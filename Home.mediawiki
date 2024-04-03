@@ -13,6 +13,6 @@
 * [https://energyfromthorium.com/pdf/NAT_MSRchemistry.pdf Molten-Salt Reactor Chemistry] 
 
 ==Links==
-* [THERMOCHIMICA https://github.com/ORNL-CEES/thermochimica] GitHub 
+* [https://github.com/ORNL-CEES/thermochimica THERMOCHIMICA] GitHub 
 * Energy from Thorium PDF archive: https://energyfromthorium.com/pdf/
 * MSR archive by Aslak: https://github.com/openmsr/msr-archive/
