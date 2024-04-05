@@ -1,3 +1,10 @@
+Questions:
+ 1. Are oxides introduced to the fuel during the fission process, refueling, etc?
+ 2. Why HALEU?
+ 3. What structural metals are our units going to be made of?
+ 4. What about thorium?
+
+presentation (so far): https://docs.google.com/presentation/d/1fNZH6ZYPl78KBllEtjGeoFfYAlYsvs35YZGwvJKxxUc/edit?usp=sharing
 
 ![chemical aspects-07](https://github.com/ondrejch/Molten_salt_chemistry/assets/165953915/92c7102d-b5ed-468d-b95d-4e95e466f95b)
 ![chemical aspects-11](https://github.com/ondrejch/Molten_salt_chemistry/assets/165953915/61b5d722-8542-44c5-a6cb-6b2ac3ba1010)
@@ -13,8 +20,3 @@
 ![chemical aspects-10](https://github.com/ondrejch/Molten_salt_chemistry/assets/165953915/b853d7ac-894b-4a8d-973c-0bdcfe9f094b)
 ![chemical aspects-02](https://github.com/ondrejch/Molten_salt_chemistry/assets/165953915/04047456-558c-4810-8565-a2d80baddae6)
 ![chemical aspects-08](https://github.com/ondrejch/Molten_salt_chemistry/assets/165953915/bc43de21-ab76-4d2b-8a83-181d565cbff4)
-Questions:
- 1. Are oxides introduced to the fuel during the fission process, refueling, etc?
- 2. Why HALEU?
- 3. What structural metals are our units going to be made of?
- 4. What about thorium?
