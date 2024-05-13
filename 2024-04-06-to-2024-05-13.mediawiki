@@ -2,6 +2,7 @@
 * Read Loc's report
 * Get MSTDB from ORNL's GitLab
 * https://www.overleaf.com/learn/latex/Tutorials
+* https://ubuntu.com/tutorials/command-line-for-beginners#1-overview
 
 ==Progress Report==
 * Moving!
