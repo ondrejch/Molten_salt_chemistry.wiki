@@ -1,10 +1,10 @@
-==todos==
+==ToDos==
 * Read Loc's report
 * Get MSTDB from ORNL's GitLab
 * https://www.overleaf.com/learn/latex/Tutorials
 
-==progress report==
+==Progress Report==
 * Moving!
 * finals!
 
-== questions==
+==Questions==
