@@ -4,6 +4,7 @@
 * https://www.overleaf.com/learn/latex/Tutorials
 * https://ubuntu.com/tutorials/command-line-for-beginners#1-overview
 * https://www.digitalocean.com/community/tutorials/an-introduction-to-the-linux-terminal
+* Create account https://tacc.utexas.edu/portal/login?from=/portal/
 
 ==Progress Report==
 * Moving!
