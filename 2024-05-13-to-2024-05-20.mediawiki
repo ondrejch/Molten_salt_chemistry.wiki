@@ -1,0 +1,6 @@
+==Progress Update==
+* read and took notes over Loc's report
+* finished notes on Redox Condition in Molten Salts, 1969 report Molten Salt Reactor Chemistry
+* created TACC account
+* uploaded notes pdfs to usha
+* necessary review on python skills
