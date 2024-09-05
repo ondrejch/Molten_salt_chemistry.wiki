@@ -21,6 +21,18 @@
 ==Literary Review Work==
 * Put links to collections of Papers that may prove useful
 * [https://www.researchrabbitapp.com/collection/public/N6K5894GZ8 RR: Sensor Development]
+* [https://www.researchrabbitapp.com/collection/public/EZR2QO4061 RR: MSRR Chemistry Introduction]
+* [https://www.researchrabbitapp.com/collection/public/E6XEOQMNZG RR: Prospectus]
+* [https://www.researchrabbitapp.com/collection/public/R6D1RMPRZP RR: Radio-Isotope Production]
+* [https://www.researchrabbitapp.com/collection/public/DLWVXE1Q6E RR: Fuel Cycles]
+* [https://www.researchrabbitapp.com/collection/public/OLE1OMWKZK RR: Transmutation]
+* [https://www.researchrabbitapp.com/collection/public/OZYEO81R6Y RR: Depletion]
+* [https://www.researchrabbitapp.com/collection/public/R6D1RMRRZP RR: Radiolysis]
+* [https://www.researchrabbitapp.com/collection/public/5ZQ9M3MKZ2 RR: Composition]
+* [https://www.researchrabbitapp.com/collection/public/MLP1DK256G RR: Containment]
+* [https://www.researchrabbitapp.com/collection/public/N6K1PN0GL8 RR: Corrosion]
+* [https://www.researchrabbitapp.com/collection/public/8ZMP3G1MZQ RR: Digital Twin Technologies]
+* [https://www.researchrabbitapp.com/collection/public/OZYEOW916Y RR: Thermochemical Modeling Tools]
 
 ==Links==
 * [https://github.com/ORNL-CEES/thermochimica THERMOCHIMICA] GitHub 
