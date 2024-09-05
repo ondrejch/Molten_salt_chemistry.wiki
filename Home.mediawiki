@@ -18,6 +18,9 @@
 * [https://energyfromthorium.com/pdf/FFR_chap12.pdf FFR Chapter 12: Chemical Aspects of Molten Fluoride Salt Reactor Fuels]
 * [https://energyfromthorium.com/pdf/NAT_MSRchemistry.pdf Molten-Salt Reactor Chemistry] 
 
+==Literary Review Work==
+* Put links to collections of Papers that may prove useful
+
 ==Links==
 * [https://github.com/ORNL-CEES/thermochimica THERMOCHIMICA] GitHub 
 * Energy from Thorium PDF archive: https://energyfromthorium.com/pdf/
