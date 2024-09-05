@@ -12,6 +12,7 @@
 ==Reports==
 
 * Put your Overleaf links here
+* [[Duong_Speciation_MSR_EndOfLife]]
 
 ==MSR chemistry documents==
 * [https://energyfromthorium.com/pdf/FFR_chap12.pdf FFR Chapter 12: Chemical Aspects of Molten Fluoride Salt Reactor Fuels]
