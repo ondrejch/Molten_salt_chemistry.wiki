@@ -18,7 +18,7 @@
 * [https://energyfromthorium.com/pdf/FFR_chap12.pdf FFR Chapter 12: Chemical Aspects of Molten Fluoride Salt Reactor Fuels]
 * [https://energyfromthorium.com/pdf/NAT_MSRchemistry.pdf Molten-Salt Reactor Chemistry] 
 
-==Literary Review Work==
+==Literature Review Work==
 * [https://www.zotero.org/groups/5649407/ut_molten_salt_thermochemistry Zotero Group: UT Molten Salt Thermochemistry]
 * [https://www.researchrabbitapp.com/collection/public/N6K5894GZ8 RR: Sensor Development]
 * [https://www.researchrabbitapp.com/collection/public/EZR2QO4061 RR: MSRR Chemistry Introduction]
