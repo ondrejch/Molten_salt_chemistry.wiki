@@ -19,7 +19,7 @@
 * [https://energyfromthorium.com/pdf/NAT_MSRchemistry.pdf Molten-Salt Reactor Chemistry] 
 
 ==Literary Review Work==
-* Put links to collections of Papers that may prove useful
+* [https://www.zotero.org/groups/5649407/ut_molten_salt_thermochemistry Zotero Group: UT Molten Salt Thermochemistry]
 * [https://www.researchrabbitapp.com/collection/public/N6K5894GZ8 RR: Sensor Development]
 * [https://www.researchrabbitapp.com/collection/public/EZR2QO4061 RR: MSRR Chemistry Introduction]
 * [https://www.researchrabbitapp.com/collection/public/E6XEOQMNZG RR: Prospectus]
