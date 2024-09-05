@@ -20,6 +20,7 @@
 
 ==Literary Review Work==
 * Put links to collections of Papers that may prove useful
+* [https://www.researchrabbitapp.com/collection/public/N6K5894GZ8 RR: Sensor Development]
 
 ==Links==
 * [https://github.com/ORNL-CEES/thermochimica THERMOCHIMICA] GitHub 
