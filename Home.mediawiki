@@ -1,6 +1,6 @@
 =Welcome to the Molten_salt_chemistry wiki!=
 
-==Weekly updates for Friday meetings==
+==Weekly updates for Thursday meetings==
 
 * [[2024-08-29 to 2024-09-05]]
 * [[2024-05-21 to 2024-05-27]]
@@ -13,6 +13,7 @@
 
 * Put your Overleaf links here
 * [[Duong_Speciation_MSR_EndOfLife]]
+* [https://www.overleaf.com/read/xwbkyxbtzbmk#2d8454 Braden's PhD Research Outline]
 
 ==MSR chemistry documents==
 * [https://energyfromthorium.com/pdf/FFR_chap12.pdf FFR Chapter 12: Chemical Aspects of Molten Fluoride Salt Reactor Fuels]
