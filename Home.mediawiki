@@ -1,5 +1,7 @@
 =Welcome to the Molten_salt_chemistry wiki!=
 
+
+
 ==Weekly updates for Thursday meetings==
 
 * [[2024-10-03 to 2024-10-10]]
@@ -21,13 +23,42 @@
 * [[Duong_Fission_Gas_Speciation]]
 * [https://www.overleaf.com/read/xwbkyxbtzbmk#2d8454 Braden's PhD Research Outline]
 
-==MSR chemistry documents==
+==Research Efforts==
+
+===Research Plans===
+* [https://www.overleaf.com/read/xwbkyxbtzbmk#2d8454 Braden's PhD Research Outline]
+* [[Jorge's Research Plan]]
+* [[Sophie's Research Plan]]
+
+===Phase 1===
+====Lit. Reviews====
+* [https://www.overleaf.com/read/fjznmxysggdg#bc46a4 MIT Loop Literature Review]
+====Box Projects====
+* Box Project #: Salt Type, Var 1, Var 2 - Condition of Interest
+   *CS - Clean Flibe
+   *FS - Fueled Salt
+*[[Box Project 1: CS, Temp, Hyper-Hypo Stoichiometric F - Vapor Phase & Redox Potential]]
+*[[Box Project 2: CS, Temp, O Content - Vapor Phase & Redox Potential]]
+*[[Box Project 3: CS, Temp, He Content - Vapor Phase & Redox Potential]]
+*[[Box Project 4: CS, Temp, Xe Content - Vapor Phase & Redox Potential]]
+*[[Box Project 5: FS, Temp, UF4 Concentration - Vapor Phase & Redox Potential]]
+*[[Box Project 6: FS, Temp, Hyper-Hypo Stoichiometric F - Vapor Phase & Redox Potential]]
+*[[Box Project 7: FS, Temp, O Content - Vapor Phase & Redox Potential]]
+*[[Box Project 8: FS, Temp, He Content - Vapor Phase & Redox Potential]]
+*[[Box Project 9: FS, Temp, Xe Content - Vapor Phase & Redox Potential]]
+*[[Box Project 10: FS, Temp, H(tritium) Content, - Vapor Phase & Redox Potential]]
+
+
+
+==Resources==
+
+===MSR chemistry documents===
 * [https://energyfromthorium.com/pdf/FFR_chap12.pdf FFR Chapter 12: Chemical Aspects of Molten Fluoride Salt Reactor Fuels]
 * [https://energyfromthorium.com/pdf/NAT_MSRchemistry.pdf Molten-Salt Reactor Chemistry] 
 * [https://doi.org/10.1016/j.anucene.2017.06.043 Ridley, Gavin, and Ondrej Chvala. "A method for predicting fuel maintenance in once-through MSRs." Annals of Nuclear Energy 110 (2017): 265-281.]
 * [https://www.mdpi.com/2673-7264/1/2/12 Besmann, Theodore M., and Juliano Schorne-Pinto. "Developing practical models of complex salts for molten salt reactors." Thermo 1.2 (2021): 168-178.]
 
-==Literature Review Work==
+===Literature Review Work===
 * [https://www.zotero.org/groups/5649407/ut_molten_salt_thermochemistry Zotero Group: UT Molten Salt Thermochemistry]
 * [https://www.researchrabbitapp.com/collection/public/N6K5894GZ8 RR: Sensor Development]
 * [https://www.researchrabbitapp.com/collection/public/EZR2QO4061 RR: MSRR Chemistry Introduction]
@@ -43,7 +74,7 @@
 * [https://www.researchrabbitapp.com/collection/public/8ZMP3G1MZQ RR: Digital Twin Technologies]
 * [https://www.researchrabbitapp.com/collection/public/OZYEOW916Y RR: Thermochemical Modeling Tools]
 
-==Links==
+===Links===
 * [https://github.com/ORNL-CEES/thermochimica THERMOCHIMICA] GitHub 
 * Energy from Thorium PDF archive: https://energyfromthorium.com/pdf/
 * MSR archive by Aslak: https://github.com/openmsr/msr-archive/
