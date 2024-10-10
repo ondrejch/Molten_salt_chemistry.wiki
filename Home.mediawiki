@@ -37,6 +37,7 @@
 * Box Project #: Salt Type, Var 1, Var 2 - Condition of Interest
    *CS - Clean Flibe
    *FS - Fueled Salt
+*[[Box Project 0: Phase Diagrams for Pure Salt vs Clean Salt]]
 *[[Box Project 1: CS, Temp, Hyper-Hypo Stoichiometric F - Vapor Phase & Redox Potential]]
 *[[Box Project 2: CS, Temp, O Content - Vapor Phase & Redox Potential]]
 *[[Box Project 3: CS, Temp, He Content - Vapor Phase & Redox Potential]]
