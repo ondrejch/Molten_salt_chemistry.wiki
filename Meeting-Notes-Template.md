@@ -1,7 +1,7 @@
 ## Action Items from the Last Meeting
 ### Braden
 * **Item 1**
-  * _Explanation 1_
+  *  _Explanation 1_
 * **Item 2**
   * _Explanation 2_
 
