@@ -54,33 +54,53 @@ The Chemistry of Molten salt fueled reactors can be complex when we must account
 ### The Design and Development of a Single Dimensional Corrosion Model for Molten Salt Digital Twin Applications
 
 **Purpose Statement**
-To introduce a 1-D corrosion model and describe how adjustments have been made to account for complexities not captured by the model and to then demonstrate how this model can be used to inform the operation of the MIT Molten Salt Loop.
+To introduce a 1-D corrosion model and describe how adjustments have been made to account for complexities not captured by the model (grain boundary atack) and to then demonstrate how this model can be used to inform the operation of the MIT Molten Salt Loop.
 
 
 **Story Synopsis**
-
+1-D simulations of corrosion have traditionally struggled with accuracy because of complexities such as... More accurate tools exist, however these are computationally expensive. For chemistry to be incorporated into a digital twin we need a reliable, less exhaustive method for predicting corrosion effects. This work attempts to accomplish this by ... 
 
 **Outcomes**
+* The publication of a repository with the tool I built and a description of its proven use cases and limitations
+* A Journal or conference publication of
+* A step stool for future work including the design of remote corrosion detection system. 
 
-### Title
+### An Exploration of Possible Methods for Remote Corrosion Detection in Irradiated Fluoride Molten Salts Through the use of Gamma Spectroscopy  
+
 **Purpose Statement**
+To suggest 2-3 methods by which the remote detection of corrosion may be accomplished.
 
+This paper will propose and evaluate several methods by which a radio tracer may become activated and then detected when significant levels of corrosion are occuring. Some of the concepts that may be explored are included here:
+
+1. _Unassisted Detection_: A natural tracer is created when the steel corrodes and activates one of the alloyed metals inside. This activated alloy component then produces a strong enough gamma signature that it can be detected despite large amounts of background.
+
+2. A) _Sacrificial Anode_: A sacrificial anode whose corrosion and subsequent activation indicates the shifting redox state of the salt before major structural damage occurs.
+   B) _Dopped Sacrificial Anode_: In this concept the sacrificial anode is doped either by alloying or heavy element bombardment so that at a prescribed extent of corrosion the radio tracer is released and activated. 
+
+3. _Collection Cathode_: Where there is a natural radio tracer but its signal is too diffuse to serve as a strong indication of corrosion, this signal may be concentrated through the deposition of the material on an appropriately placed electrode. 
+
+The 1-D corrosion tool developed previously would be used to test these concepts to determine the rate and possible concentrations of tracer. These concentrations would then be passed to the SCALE team to be irradiated and to determine whether or not they would show up on the gamma detector.
 
 
 **Story Synopsis**
-
+It is important to monitor the corrosion occurring in our molten salt systems. Accurate detection and control of corrosion will be key to ensuring the safe, long-lived operation of future MSRs. Electrochemical sensors offer may advantages but are still under development and are not yet sufficiently robust to withstand the harsh MSR environment. Some work has been done using gamma detectors to indicate... This work will examine if those same gamma detectors can be used to indicate the extent of corrosion occurring in the system. 
 
 **Outcomes**
+* Publication and Conference
+* Research Grant Proposal 
+* Possible Patent 
 
-### Title
+### Predicting Corrosion and Material Deposition in a Heated Molten Fluoride Salt System 
 **Purpose Statement**
-
+In this paper we would mesh a non-isothermal molten salt loop, solving our simple corrosion model for each segment and having each salt segment run thermochimica. This would be tied to a 1-dimensional transport code which would bring the species into the next cell. 
 
 
 **Story Synopsis**
 
 
 **Outcomes**
+* Demonstration of efficacy of Corrosion Digital Twin
+* Explorations of Radiation Corrosion impacts and how the tool would need to be adapted to account for this.
 
 ### Title
 **Purpose Statement**
