@@ -60,8 +60,7 @@
 * [https://energyfromthorium.com/pdf/NAT_MSRchemistry.pdf Molten-Salt Reactor Chemistry] 
 * [https://doi.org/10.1016/j.anucene.2017.06.043 Ridley, Gavin, and Ondrej Chvala. "A method for predicting fuel maintenance in once-through MSRs." Annals of Nuclear Energy 110 (2017): 265-281.]
 * [https://www.mdpi.com/2673-7264/1/2/12 Besmann, Theodore M., and Juliano Schorne-Pinto. "Developing practical models of complex salts for molten salt reactors." Thermo 1.2 (2021): 168-178.]
-* [Applications of Thermochemical Modeling in Molten Salt Reactors
-by Theodore M. Besmann et al. Materials 2024, 17, 495.  https://www.mdpi.com/1996-1944/17/2/495]
+* [https://www.mdpi.com/1996-1944/17/2/495 Theodore M. Besmann et al. "Applications of Thermochemical Modeling in Molten Salt Reactors," Materials 2024, 17, 495.  ]
 
 ===Literature Review Work===
 * [https://www.zotero.org/groups/5649407/ut_molten_salt_thermochemistry Zotero Group: UT Molten Salt Thermochemistry]
