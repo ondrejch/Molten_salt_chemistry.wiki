@@ -1,5 +1,6 @@
 # Publication Plan 
 
+The purpose of this document is to record the concept and motivation for various publications I hope to have. Listing a publication here is by no means an indication of commitment to completing each publication during course of my studies.
 
 ## Past Publications
 - To Be Filled After Publication -
@@ -113,4 +114,12 @@ In this paper we would mesh a non-isothermal molten salt loop, solving our simpl
 **Outcomes**
 
 ## The Purpose Tree for my Work
+
+1. The world Need Sustainable, Affordable Energy and the Deployment of this Energy Must be done in a Just and Equitable Fashion so that All peoples may be Benefited by an Abundance Of Power
+2. Fission Power is the next rung in the energy density ladder. Post 1970's nuclear accidents it was never scaled to its full abilities, allowing fossil fuels to entrench themselves in our lives and economies by offering a variety of products to buffer their economic fortune against the ebb and flow of the energy market.
+3. Nuclear has several advantages which may prove competitive against Fossil Fuel energy systems, competing in areas other renewables cannot:Extremely Low Carbon Footprint Power, Thermal Heat Production, Shared Power Conversion Schemes (the possibility of a coal to nuclear transition). However, traditional reactors are plagued by high capital cost, lengthy construction times, antiquated regulatory practices, and misinformed public perception.
+4. Molten Salt Reactors offer market advantages which may help establish the technology. These include: the production of high Temp thermal power for use in cogeneration schemes (desalination and chemical production), the ease of online reprocessing through selective deposition of material through electrolysis 
+5. To be able to reap the benefits MSRs offer, the technology must be matured and then successfully deployed. Active areas of research include: The construction and testing of bench scale systems, the development of related sensors, the conceptual design of reactor systems (thermo hydraulics and neutronics) and the development of digital twins (Which I view as a hybrid between the construction of a real system and the design of a conceptual one).
+6. Given my current position in life (Married with a wife that works and a small kid at home) I would need to pursue a graduate degree that would afford me some flexibility in work schedule so that my wife and I can support each other in our work as we also raise our son. Experimental work, though appealing to me, has rigid and intense time requirements, and the work done in a PhD can have limited applications. That said, I do not want to spend my time constructing "paper reactors". I believe computational work centered on the construction and operation of real systems is the right research space for me at this time. It will enable a transition to a variety of fields of work on real systems once they are constructed.
+7. Nuclear/Chemical Engineering is in high demand. A project which would help to develop my understanding and abilities in both these disciplines is crucial. The study of corrosion and salt chemistry would have application to both th construction and operation of real systems, and to the design of waste reprocessing schemes which might help solidify the market advantage of Molten Salt Reactors.
 
