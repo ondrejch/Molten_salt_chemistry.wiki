@@ -37,6 +37,10 @@
 ===Phase 1===
 ====Lit. Reviews====
 * [https://www.overleaf.com/read/fjznmxysggdg#bc46a4 MIT Loop Literature Review]
+
+====Sanity Checks====
+*[[Redox Run, Flibe + UF4 with Hypo and Hyper Stochiometric F content]]
+
 ====Box Projects====
 * Box Project #: Salt Type, Var 1, Var 2 - Condition of Interest
    *CS - Clean Flibe
