@@ -7,4 +7,10 @@ Planed Simulation
 Temperature Range: 600 - 1200 K
 Composition Range: 
 * Extreme HypoStoch. Uranium Pellet into Pure Flibe
-*  
+* 0.1 - 25 % HypoStoch. 
+   * Calculated as `New F = Stoch. F - Per. Change * (Stoch. F)`
+* 0.1 - 25 % Hyper Stoch. 
+   * Calculated as `New F = Stoch. F + Per. Change * (Stoch. F)`
+
+Calculation Tool
+[Excel Mol% Calc.](https://utexas-my.sharepoint.com/:x:/g/personal/bkc959_my_utexas_edu/EehF_8aia4tEiOddmnToUuIB202cBmuki1SeKf5WIWOwPw?e=NpIhAc)
