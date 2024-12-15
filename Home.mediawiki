@@ -43,6 +43,7 @@
 
 ====Sanity Checks====
 *[[Redox Run, Flibe + UF4 with Hypo and Hyper Stochiometric F content]]
+*[[Thermochimica Python scripts for FLiBe-U and FLiBe-U + structural steel systems]]
 
 ====Box Projects====
 * Box Project #: Salt Type, Var 1, Var 2 - Condition of Interest
