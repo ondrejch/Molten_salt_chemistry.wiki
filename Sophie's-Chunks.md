@@ -25,3 +25,5 @@ These Tasks will be divided based on current project focuses. I (Braden) Will do
 
 - [ ] **Construct the needed input Files**  
    - Begin with a single input file. Make sure that works, then modify it to create the rest. 
+
+- [ ] **Create summary slides for Everything Done So Far**
