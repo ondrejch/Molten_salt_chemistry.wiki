@@ -8,6 +8,9 @@ These Tasks will be divided based on current project focuses. I (Braden) Will do
 - [ ] **Download and Use an Example Pin Cell**
     - Consider trying to change the geometry and reflective boundaries. Record what these changes mean. (Eg: Adjust the reflective boundary so that it is twice as far away. What would this represent in a larger "infinite" reactor? 
 
+- [ ] **Create a Commented version of the Pin Cell Code**
+   - If you do this by yourself, this can take much longer than 30 minutes as you have to read large amounts of documentation. Consider using chat GPT to help get you started, then work through the code piece by piece until you have a solid understanding of what is being done. Use the Documentation or Chat GPT if you have a question about what a specific line does.  
+
 - [ ] **Write a material section for the type of steel we want to use.**
    - Learn how to write a material section. Write down questions you have and try to find the answers. Consider replacing the clad of your pin cell model with the steel to make sure it is behaving as you expect.
 
