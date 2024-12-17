@@ -31,6 +31,12 @@
 
 ==Research Efforts==
 
+===30-min Research Chunks===
+Undergraduate research can be challenging due to high course loads and frequent testing. It is prudent to approach your research by what can be done in 30 minutes of dedicated effort as that is often all that can be done some days. These plans below are a way to break-up the larger tasks found on the Issue board into bite-size research challenges. This is a good place to get started when you are not sure what to do next. They will be updated as we move forward, so Be sure to mark each completed as you work.
+ 
+*[[Jorge's Chunks]]
+*[[Sophie's Chunks]]
+
 ===Research Plans===
 * [https://www.overleaf.com/read/xwbkyxbtzbmk#2d8454 Braden's PhD Research Outline]
 * [[Jorge's Research Plan]]
