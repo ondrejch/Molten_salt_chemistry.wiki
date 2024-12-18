@@ -11,6 +11,7 @@ Simplification of Information presented here:
 ## Periodic Table Trends (ElectroNegativity, Electron Affinity, Atomic Radius, Valency, etc.)
 
 Images of important Trends seen below. An interactive page can be found here with other trends [Interactive Periodic Table](https://pubchem.ncbi.nlm.nih.gov/periodic-table/)
+
 Raw Data: 
 [PubChemElements_all.csv](https://github.com/user-attachments/files/18189588/PubChemElements_all.csv)
 
