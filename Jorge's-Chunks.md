@@ -5,7 +5,7 @@ When limited on time, these research tasks are a good place to start. Most shoul
 These Tasks will be divided based on current project focuses. I (Braden) Will do my best to add chunks to this document as you complete them, but the idea is that you will eventually learn how to create similar bite sized research plans for yourself, so please do not be afraid to create your own here. You can either use this page to record thoughts and comments, or you can use the issue board where the larger research tasks can be found.Time spent recording progress and writing your thoughts is time well spent. 
 
 ## Open MC Work
-- [x] **Download and Use an Example Pin Cell**
+- [ ] **Download and Use an Example Pin Cell**
     - Consider trying to change the geometry and reflective boundaries. Record what these changes mean. (Eg: Adjust the reflective boundary so that it is twice as far away. What would this represent in a larger "infinite" reactor? 
 
 - [ ] **Create a Commented version of the Pin Cell Code**
