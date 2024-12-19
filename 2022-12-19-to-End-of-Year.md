@@ -34,7 +34,7 @@
 Goal: Have a decent proposal following the outline in [[Initial Thoughts]] ready to send Ted Bessmen before Classes Start
 
 ## Questions for Upcoming Meeting
-* What is [[[Thermochimica Python scripts for FLiBe-U and FLiBe-U + structural steel systems]]
+* What is [[Thermochimica Python scripts for FLiBe-U and FLiBe-U + structural steel systems]]
 
 # Meeting Notes 10-3-2024
 
