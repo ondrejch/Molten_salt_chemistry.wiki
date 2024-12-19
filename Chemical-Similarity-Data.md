@@ -5,6 +5,7 @@ Simplification of Information presented here:
 ![image](https://github.com/user-attachments/assets/24ba133a-959d-48ef-be67-77d10f295e6f)
 
 ### Version 2
+![image](https://github.com/user-attachments/assets/1c8b5872-6b9d-4c13-b355-78946a8f1329)
 
 ## Periodic Table Trends (ElectroNegativity, Electron Affinity, Atomic Radius, Valency, etc.)
 
