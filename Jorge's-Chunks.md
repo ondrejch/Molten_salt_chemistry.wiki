@@ -6,7 +6,9 @@ These Tasks will be divided based on current project focuses. I (Braden) Will do
 
 ## Open MC Work
 - [ ] **Download and Use an Example Pin Cell**
-    - Consider trying to change the geometry and reflective boundaries. Record what these changes mean. (Eg: Adjust the reflective boundary so that it is twice as far away. What would this represent in a larger "infinite" reactor? 
+    - Consider trying to change the geometry and reflective boundaries. Record what these changes mean. (Eg: Adjust the reflective boundary so that it is twice as far away. What would this represent in a larger "infinite" reactor?
+
+ive been following this example of a pin cell for reference using the jupyter notebook file, so far learning the pincell example thoroughly [pincell example 1](https://docs.openmc.org/en/v0.9.0/examples/pincell.html) 
 
 - [ ] **Create a Commented version of the Pin Cell Code**
    - If you do this by yourself, this can take much longer than 30 minutes as you have to read large amounts of documentation. Consider using chat GPT to help get you started, then work through the code piece by piece until you have a solid understanding of what is being done. Use the Documentation or Chat GPT if you have a question about what a specific line does.  
