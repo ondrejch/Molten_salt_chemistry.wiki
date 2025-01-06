@@ -29,5 +29,5 @@ Raw Data:
 ## Metal Behaviors
 
 ### Activity Series 
-
+[textBook Pages](https://diverdi.colostate.edu/all_courses/CRC%20reference%20data/electrochemical%20series.pdf)
 ### Metal Fluoride Info 
