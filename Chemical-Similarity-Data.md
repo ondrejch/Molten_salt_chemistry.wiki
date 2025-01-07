@@ -31,3 +31,6 @@ Raw Data:
 ### Activity Series 
 [textBook Pages](https://diverdi.colostate.edu/all_courses/CRC%20reference%20data/electrochemical%20series.pdf)
 ### Metal Fluoride Info 
+
+- This Excel contains what should be an exaustive list of possible Flourides. If I choose to take this a step further I can find thermophysical properties for many of these using the NSIT database
+[PubChemElements_all.xlsx](https://github.com/user-attachments/files/18338675/PubChemElements_all.xlsx)
