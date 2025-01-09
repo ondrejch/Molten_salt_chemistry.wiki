@@ -41,3 +41,4 @@ This portion of the study will focus on the relative significance of different e
 * Delayed Neutron Precursors 
 
 * Significant Neutron Absorbers  
+   - [Chart of Nuclides](https://www-nds.iaea.org/relnsd/vcharthtml/VChartHTML.html)
