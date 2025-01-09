@@ -35,7 +35,8 @@ The Idea here is to understand the relative importance of a species based on its
 ### Risk Factor 
 This portion of the study will focus on the relative significance of different elements based on radiotoxicity, likelihood of release, and impact on core operations. 
 
-* Volatility Hazards
+* Health Risk Factors
+   - [Cancer Risk Coefficients](https://www.epa.gov/sites/default/files/2015-05/documents/402-r-99-001.pdf)
 
 * Delayed Neutron Precursors 
 
