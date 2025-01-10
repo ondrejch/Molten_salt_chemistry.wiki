@@ -39,6 +39,8 @@ This portion of the study will focus on the relative significance of different e
    - [Cancer Risk Coefficients](https://www.epa.gov/sites/default/files/2015-05/documents/402-r-99-001.pdf)
 
 * Delayed Neutron Precursors 
+   - the short lived nature of the delayed precursors means there may not be a large need for their representation in the model as the speed they may accumulate far slower than they decay. Key factors: residency period, steady state concentration, solubility limits.
+![image](https://github.com/user-attachments/assets/d6eca74c-dc58-4b4e-a5c8-1ae5ed497d5b)
 
 * Significant Neutron Absorbers  
    - [Chart of Nuclides](https://www-nds.iaea.org/relnsd/vcharthtml/VChartHTML.html)
