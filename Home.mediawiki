@@ -55,7 +55,8 @@ Undergraduate research can be challenging due to high course loads and frequent 
 
 ====Simulation Surrogacy Method Development====
 * [[Initial Thoughts]]
-* [[Chemical Similarity Data]] 
+* [[Chemical Similarity Data]]
+* [[Concept Map 1/15/20205]]
 
 ====Box Projects====
 * Box Project #: Salt Type, Var 1, Var 2 - Condition of Interest
