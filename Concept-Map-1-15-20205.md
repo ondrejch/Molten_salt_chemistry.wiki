@@ -19,7 +19,7 @@ By having both absolute val and the sign, we can estimate the expected level of 
 
 7. Rather than hard-code the comparison map, it should be a separate file so that it can be easily exchanged. This will allow:
 
-    1. Agreement on records norm.
+    1. Assessment of Various Maps
 
     2. Backwards compatibility to older versions or MSTDB.
 
