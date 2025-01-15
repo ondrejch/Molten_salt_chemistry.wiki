@@ -57,6 +57,7 @@ Undergraduate research can be challenging due to high course loads and frequent 
 * [[Initial Thoughts]]
 * [[Chemical Similarity Data]]
 * [[Concept Map 1/15/20205]]
+* [[Proposed Approach #1]]
 
 ====Box Projects====
 * Box Project #: Salt Type, Var 1, Var 2 - Condition of Interest
