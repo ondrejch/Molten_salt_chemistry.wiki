@@ -29,7 +29,5 @@ By having both absolute val and the sign, we can estimate the expected level of 
 
 9. The phase data file should be in a format that allows us to track phase behavior (Deposition, Off-Gassing, Sublimation, etc.) with time in addition to mapping the primary simulation(SCALE/OpenMC).
 
-9. It will be useful to check what levels the system and how.
-
-• This may serve as a play for future iterations in code which I hope will be introducing some form of meshing to monitor movement of species between phases along the length of an irradiated loop.
+10. It will be useful to check what leaves the system and how. This may serve as a plug for future iterations of the code which I hope will be introducing some form of meshing to monitor movement of species between phases along the length of a non-isothermal irradiated loop.
 
