@@ -26,9 +26,13 @@ This Approach was drafted without any information regarding risk, impact or abun
 ### "Accuracy Assessment"
 
 * Each Pairing of a Cadidate with a surrogate will be given a score:
+
    1 - Good Paring (Meets Conditions in Methodology step 2.)
+
    2 - Decent Paring (Meets Conditions in Methodology step 3.)
+
    3 - Poor Paring (Meets Conditions in Methodology step 4.)
+
 * Some Key Metrics Relating to Chemical Similarity will also be recorded
    * Difference between greatest/most matched Standard Potential of Candidate and Surrogate
    * Electronegativity
