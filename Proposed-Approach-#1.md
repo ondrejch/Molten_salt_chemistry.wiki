@@ -20,7 +20,7 @@ This Approach was drafted without any information regarding risk, impact or abun
 
 3. Baring a "Perfect Match", we would then compare the half reaction of greatest potential, for example if Candidate X has a 4+, and a 2+ reaction, and the proposed surrogate S has a 2+, 1+ reaction, but the 2+ reaction of both has the greatest potential, and that potential is similar, then these will be considered an appropriate match. 
 
-4. If a given Candidate has no match under the previous descriptions, there are three options available: 1) Match based on similar Electronegativity, 2) Match Based on Similar Melting Point, 3) Determine that there is no available match.
+4. If a given Candidate has no match under the previous descriptions, there are three options available: 1) Match based on similar Electronegativity, 2) Match Based on Similar Melting Point(Elemental or Fluoride?), 3) Determine that there is no available match.
 
 
 ### "Accuracy Assessment"
