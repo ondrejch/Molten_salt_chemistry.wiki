@@ -28,7 +28,7 @@ ive been following this example of a pin cell for reference using the jupyter no
 ## Literature Work 
  
 - [ ] **Explore What Types of Steel are used in Nuclear Reactors. Write your Findings down**
-   - There are a few types of steel that are used in reactors. Learn about them. Learn what is different, what the composition of each is, what the strengths and weaknesses of each are. Consider creating a table of some kind for easy reference
+   - There are a few types of steel that are used in reactors. Learn about them. Learn what is different, what the composition of each is, what the strengths and weaknesses of each are. Consider creating a table of some kind for easy reference (CURRENTLY WORKING ON AS OF 1/26/25)
 
 - [ ] **Learn about the type of steel used in the MIT Flow Loop**
    - In our OpenMC work we will want to know the composition of the Steel in the loop. Try and find that information. If you get stuck, ask Braden for a good starting point. 
