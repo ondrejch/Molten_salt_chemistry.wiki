@@ -13,8 +13,8 @@ ive been following this example of a pin cell for reference using the jupyter no
 - [x] **Create a Commented version of the Pin Cell Code**
    - If you do this by yourself, this can take much longer than 30 minutes as you have to read large amounts of documentation. Consider using chat GPT to help get you started, then work through the code piece by piece until you have a solid understanding of what is being done. Use the Documentation or Chat GPT if you have a question about what a specific line does.  
 
-- [ ] **Write a material section for the type of steel we want to use.**
-   - Learn how to write a material section. Write down questions you have and try to find the answers. Consider replacing the clad of your pin cell model with the steel to make sure it is behaving as you expect.
+- [x] **Write a material section for the type of steel we want to use.**
+   - Learn how to write a material section. Write down questions you have and try to find the answers. Consider replacing the clad of your pin cell model with the steel to make sure it is behaving as you expect. (WORKING ON AS OF 1/30/25)
 
 - [ ] **Write the geometry section**
    - In this simulation we will be using a steel "coupon", build an appropriate geometry. Consider using the geometry debug or plotting feature to check progress. 
@@ -27,7 +27,7 @@ ive been following this example of a pin cell for reference using the jupyter no
 
 ## Literature Work 
  
-- [ ] **Explore What Types of Steel are used in Nuclear Reactors. Write your Findings down**
+- [x] **Explore What Types of Steel are used in Nuclear Reactors. Write your Findings down**
    - There are a few types of steel that are used in reactors. Learn about them. Learn what is different, what the composition of each is, what the strengths and weaknesses of each are. Consider creating a table of some kind for easy reference (CURRENTLY WORKING ON AS OF 1/26/25)
 
 - [ ] **Learn about the type of steel used in the MIT Flow Loop**
