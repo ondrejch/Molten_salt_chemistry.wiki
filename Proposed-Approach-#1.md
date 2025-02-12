@@ -42,6 +42,8 @@ Out of an interest in determining the "accuracy" or how justifiable a given pari
    * Electron Affinity
    * Melting Point
 
+### Justifications
+
 ***
 
 ## Results 
@@ -51,5 +53,18 @@ Out of an interest in determining the "accuracy" or how justifiable a given pari
 ### Elemental Mapping Report 
 
 ### Next Steps: Improved Methodologies, Barriers and Important Assessments
+
+Any experienced chemist should immediately spot many holes in this methodology. These include the use of standard potential vs potentials at the appropriate temperatures, the lack of information on Fluoride specific reactions, and an incomplete representation of possible valencies for many elements. As mentioned earlier, a complete thermochemical representation of each element would eliminate the need for these approximations. That said, there are more appropriate approximations that might be made if good data can be found. This section of the report presents a few methods we continue to explore which may improve the elemental mapping.
+
+**1. Temperature Dependence** 
+
+**2. Energy of Formation**
+
+**3. Fluoride Specific Data**  
+
+***
+## Sources and Supplementary Material 
+
+#Half-Reactions 
 
 ### Code 
