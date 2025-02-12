@@ -43,6 +43,34 @@ Out of an interest in determining the "accuracy" or how justifiable a given pari
    * Melting Point
 
 ### Justifications
+One of the obvious flaws of this methodology is the use of standard potentials vs at-temperature potentials. The reasoning for this is two fold:
+
+1. This is an attempt to make a general mapping methodology that is independent of fuel cycle and/or general salt composition. As finding the actual potential requires simulation specific data such as temperature and concentrations, it would be preferable to use the constant standard potentials instead. 
+
+2. According to the nernst equation, potential scales linearly with temperature.  Thus so long as reactions are of the same valency, the difference between standard potentials will be the same as the difference between actual potentials. Because this mapping is primarily based on the difference in potentials between similar reactions, we assume our use of standard potentials to be reasonable. 
+
+There remains one flaw that is not addressed; reactions with differing amounts of electrons scale with a different scope. In this mapping only the highest valence state is considered. If there are substantial differences between surrogate and candidate in other valence states which may become more significant at higher temperatures, the pairings may be invalid above certain temperature thresholds. This will be discussed more in future work.
+
+#### Explanation of the Nernst Equation for a Half-Cell Reaction
+
+The Nernst equation is used to calculate the reduction potential of a half-cell in an electrochemical cell. It is given by:
+
+$$E = E^0 - \frac{RT}{nF} \ln Q_r $$
+
+Where:
+- \( E \) is the reduction potential of the half-cell.
+- \( E^0 \) is the standard reduction potential.
+- \( R \) is the universal gas constant (8.314 J/mol·K).
+- \( T \) is the temperature in Kelvin.
+- \( n \) is the number of moles of electrons transferred.
+- \( F \) is the Faraday constant (96485 C/mol).
+- \( Q_r \) is the reaction quotient.
+
+The reaction quotient (\( Q_r \)), also often called the ion activity product (IAP), is the ratio between the chemical activities (\( a \)) of the reduced form (the reductant) and the oxidized form (the oxidant). The chemical activity of a dissolved species corresponds to its true thermodynamic concentration, taking into account the electrical interactions between all ions present in solution at elevated concentrations. For a given dissolved species, its chemical activity (\( a \)) is the product of its activity coefficient (\( \gamma \)) and its molar (mol/L solution) or molal (mol/kg water) concentration (\( C \)): \( a = \gamma C \).
+
+So, if the concentration (\( C \), also denoted below with square brackets [ ]) of all the dissolved species of interest is sufficiently low and their activity coefficients are close to unity, their chemical activities can be approximated by their concentrations as commonly done when simplifying, or idealizing, a reaction for didactic purposes:
+
+$$ Q_r = \frac{a_{\text{Red}}}{a_{\text{Ox}}} = \frac{[\text{Red}]}{[\text{Ox}]} $$
 
 ***
 
@@ -65,6 +93,8 @@ Any experienced chemist should immediately spot many holes in this methodology. 
 ***
 ## Sources and Supplementary Material 
 
-#Half-Reactions 
+## Half-Reactions 
+[electrochemical series.pdf](https://github.com/user-attachments/files/18771192/electrochemical.series.pdf)
+
 
 ### Code 
