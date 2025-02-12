@@ -79,6 +79,7 @@ $$ Q_r = \frac{a_{\text{Red}}}{a_{\text{Ox}}} = \frac{[\text{Red}]}{[\text{Ox}]}
 ## Results 
 
 ### Graphical Representation of Elemental Mapping 
+![Surrogate_periodic_table2](https://github.com/user-attachments/assets/86607e2f-c460-4dd6-b477-b939d7479716)
 
 ### Elemental Mapping Report 
 
@@ -98,5 +99,17 @@ Any experienced chemist should immediately spot many holes in this methodology. 
 ## Half-Reactions 
 [electrochemical series.pdf](https://github.com/user-attachments/files/18771192/electrochemical.series.pdf)
 
+## MSTB-TC Elemental Availability 
+
+### Version 3.0
+Simplification of Information presented here: 
+![image](https://github.com/user-attachments/assets/24ba133a-959d-48ef-be67-77d10f295e6f)
+
+### Version 2
+![image](https://github.com/user-attachments/assets/1c8b5872-6b9d-4c13-b355-78946a8f1329)
+
 
 ### Code 
+
+### Example Abundance Heat Map
+![Salt_periodic_table_abundance](https://github.com/user-attachments/assets/a7e73d2f-1997-402d-ba6f-bb90219e4d79)
