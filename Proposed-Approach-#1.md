@@ -51,6 +51,8 @@ One of the obvious flaws of this methodology is the use of standard potentials v
 
 There remains one flaw that is not addressed; reactions with differing amounts of electrons scale with a different scope. In this mapping only the highest valence state is considered. If there are substantial differences between surrogate and candidate in other valence states which may become more significant at higher temperatures, the pairings may be invalid above certain temperature thresholds. This will be discussed more in future work.
 
+A second aperant flaw of this proposed approach is the use of elemental properties as opposed to fluoride properties. As will be shown in the results section, most poor pairings that would use this logic are considered to be invalid, thus this inaccuracy has little impact on the actual mapping. Considerations for the inclusion of Fluoride properties and the reasoning for why they were not included in this iteration will be given in future work.  
+
 #### Explanation of the Nernst Equation for a Half-Cell Reaction
 
 The Nernst equation is used to calculate the reduction potential of a half-cell in an electrochemical cell. It is given by:
