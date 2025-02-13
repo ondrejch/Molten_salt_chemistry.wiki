@@ -103,19 +103,19 @@ Any experienced chemist should immediately spot many holes in this methodology. 
 ***
 ## Sources and Supplementary Material 
 
-## Half-Reactions 
+### Half-Reactions 
 [electrochemical series.pdf](https://github.com/user-attachments/files/18771192/electrochemical.series.pdf)
 
 ### Code 
 [GitHub Repository](https://github.com/ondrejch/Molten_salt_chemistry/tree/main/Simulation_Surrogacy)
 
-## MSTB-TC Elemental Availability 
+### MSTB-TC Elemental Availability 
 
-### Version 3.0
+#### Version 3.0
 Simplification of Information presented here: 
 ![image](https://github.com/user-attachments/assets/24ba133a-959d-48ef-be67-77d10f295e6f)
 
-### Version 2
+#### Version 2
 ![image](https://github.com/user-attachments/assets/1c8b5872-6b9d-4c13-b355-78946a8f1329)
 
 
