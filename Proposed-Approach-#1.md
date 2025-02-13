@@ -106,6 +106,9 @@ Any experienced chemist should immediately spot many holes in this methodology. 
 ## Half-Reactions 
 [electrochemical series.pdf](https://github.com/user-attachments/files/18771192/electrochemical.series.pdf)
 
+### Code 
+[GitHub Repository](https://github.com/ondrejch/Molten_salt_chemistry/tree/main/Simulation_Surrogacy)
+
 ## MSTB-TC Elemental Availability 
 
 ### Version 3.0
@@ -115,8 +118,6 @@ Simplification of Information presented here:
 ### Version 2
 ![image](https://github.com/user-attachments/assets/1c8b5872-6b9d-4c13-b355-78946a8f1329)
 
-
-### Code 
 
 ### Example Abundance Heat Map
 ![Salt_periodic_table_abundance](https://github.com/user-attachments/assets/a7e73d2f-1997-402d-ba6f-bb90219e4d79)
