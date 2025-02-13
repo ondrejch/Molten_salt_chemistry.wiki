@@ -92,17 +92,25 @@ In this graphic elements present in MSTDB-TC are denoted by a black bar. The can
 
 ### Next Steps: Improved Methodologies, Barriers and Important Assessments
 
-Any experienced chemist should immediately spot many holes in this methodology. These include the use of standard potential vs potentials at the appropriate temperatures, the lack of information on Fluoride specific reactions, and an incomplete representation of possible valencies for many elements. As mentioned earlier, a complete thermochemical representation of each element would eliminate the need for these approximations. That said, there are more appropriate approximations that might be made if good data can be found. This section of the report presents a few methods we continue to explore which may improve the elemental mapping.
+Any experienced chemist should immediately spot many holes in this methodology. These include the use of standard potential vs potentials at the appropriate temperatures, the lack of information on Fluoride specific reactions, and an incomplete representation of possible valencies for many elements. It is important to remember that a complete thermochemical representation of each element would eliminate the need for these approximations. Thus in the absence of a complete database there will always be inherent inaccuracy in any approximation. That said, there are more appropriate approximations that might be made if good data can be found. This section of the report presents a few methods we continue to explore which may improve the elemental mapping.
 
 **1. Temperature Dependence** 
+The behavior of each of these surrogates and their candidates is highly dependent on system temperature. A more robust methodology would dynamically adjust these pairings based on a given temperature for each simulation. This could easily be implemented if we continue to use the potentials of half reactions as we have done here and define expected concentrations for each reaction. The primary reason this was not done from the start was an interest in creating a mapping that could be used independent from system specific criteria.
 
 **2. Energy of Formation**
+One of the reasons for the use of the standard potentials is that the calculation of these standards is based on Gibs Free Energy. Perhaps a superior methodology would focus directly on Gibbs Free Energy of Formation for each Floride of interest. Grouping could be done using two criteria, similar gibbs free energy of formation, and matching valency. Valency would still need to be considered because part of the need for these approximations is to more accurately model the redox drift of the salt caused by fuel consumption. Representing an element X who is a tetra-fluoride as a tri-fluoride would skew the results of such a study. 
+
+The primary reason for not including this yet is the scarcity of data for many of the needed fluorides. If we had all the needed values, we could create a far more thorough database. That said, we continue to look for data so that we may begin exploring this option.   
 
 **3. Fluoride Specific Data**  
+The physical characteristics of elements, such as melting point, can only hint at how the element might behave. However, if we had this information for the various fluorides we are interested in it may prove a more effective method for grouping. This data is generally easier to find than complete thermochemical data (Entropies and Enthalpies). This was not done from the start as I could find no comprehensive list of fluoride properties but the elemental information was readily available. 
 
+Each of these methods are dependent on better data. We continue to look for that data, and as we find it plan to update the grouping methodology as needed. 
+
+Another item that will be of interest to the eventual publication of these methodologies is the inclusion of an assessment of the relative importance of those elements not yet found in the MSTDB-TC. This Assessment could examine each element based on expected abundance in the fuel cycle, possible hazards to health if released, and retaliative neutronic impact. This will help inform us of what expansions to the MSTDB-TC are most needed. 
 ***
 ## Sources and Supplementary Material 
-
+Included in this appendix are the half reactions and code used to perform the mapping, as well as some useful graphics. 
 ### Half-Reactions 
 [electrochemical series.pdf](https://github.com/user-attachments/files/18771192/electrochemical.series.pdf)
 
