@@ -23,6 +23,9 @@ ive been following this example of a pin cell for reference using the jupyter no
       2) Find an example file and switch out the Material. Try to make some changes to the geometry. Add comments to remind me what different parts of the geometry section do. 
       3) Build my geometry section from scratch, using the example file as a guide.
 
+
+- [x] **Write the tallies and settings section** 
+
 - [ ] **Make a Slide for each code section you have written so far.**
 
 ## Literature Work 
