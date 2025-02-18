@@ -16,7 +16,7 @@ ive been following this example of a pin cell for reference using the jupyter no
 - [x] **Write a material section for the type of steel we want to use.**
    - Learn how to write a material section. Write down questions you have and try to find the answers. Consider replacing the clad of your pin cell model with the steel to make sure it is behaving as you expect. (WORKING ON AS OF 1/30/25)
 
-- [ ] **Write the geometry section**
+- [x] **Write the geometry section**
    - In this simulation we will be using a steel "coupon", build an appropriate geometry. Consider using the geometry debug or plotting feature to check progress. 
    - Note: Keep the geometry as simple as possible. Maybe start with an infinite plate. Theoreticly this will only take 30-minutes, but in practice this can take longer if you are unfamiliar with python or some of the geometry arguments used (+ - | ~ ect.). Don't be afraid to break this up further. For example you could break it into three parts: 
       1) Learn what the geometry arguments mean and write a python cheat sheet
