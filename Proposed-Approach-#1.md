@@ -86,7 +86,9 @@ $$ Q_r = \frac{a_{\text{Red}}}{a_{\text{Ox}}} = \frac{[\text{Red}]}{[\text{Ox}]}
 In this graphic elements present in MSTDB-TC are denoted by a black bar. The candidates that pertain to each of these potential surrogates are colored with lighter shade of the surrogates color and share the same pattern. Each candidate is flagged according to the accuracy of their pairing. It is important to note that though this graphic shows p-block elements such as B, C, N, O, Si, P as well as H as having surrogates, these are considered to be invalid parings. Future versions of this graphic will exclude them entirely.  
 ### Elemental Mapping Report 
 The Surrogates and their Candidates are summarized in this json file. A more complete report can be found bellow. 
+
 [surrogates_and_candidates.json](https://github.com/user-attachments/files/18946891/surrogates_and_candidates.json)
+
 [[See Full Mapping Report Here]]
 
  
