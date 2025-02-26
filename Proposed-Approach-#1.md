@@ -87,6 +87,104 @@ In this graphic elements present in MSTDB-TC are denoted by a black bar. The can
 ### Elemental Mapping Report 
 The Surrogates and their Candidates are summarized in this json file. A more complete report can be found bellow. 
 
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/brade/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/brade/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Aptos Narrow", sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{vertical-align:middle;
+	white-space:normal;}
+-->
+</style>
+</head>
+
+<body link="#467886" vlink="#96607D">
+
+Sur.|Candidates
+-- | --
+Ru | H (Poor), P (Poor),  Os (Poor)
+He |  
+Li |  
+Be | V (Decent), Mn (Decent), In   (Decent), Pr (Decent), Pm (Decent), Dy (Decent), Ho (Decent), Er (Decent), Bk   (Decent), Cf (Decent), No (Decent)
+Mo | B (Poor), As (Poor), Nb   (Decent), Sb (Poor), Te (Poor), Ta (Good), W (Good), Re (Decent), Ir (Decent)
+Xe | C (Poor), S (Poor), Xe (self)
+Kr | N (Poor), Kr (self)
+Cl | O (Poor), Cl (self), Br (Good), Rn (Poor)
+F | F (self)
+Ne | Ne (self)
+Na | Na (self)
+Sr | Mg (Decent), Ca (Good),
+Cr | Al (Decent), Ti   (Decent),  Co (Decent), Cu (Decent), Ge   (Decent), Sn (Decent), Bi (Decent), Pa (Decent), Am (Decent), Cm (Decent)
+Tc | Si (Poor)
+Ar |  
+K | Fr (Good)
+Ce | Sc (Good), Gd (Good), Lu   (Good), Ac (Good), Lr (Good)
+Fe | Au (Decent)
+Ni | Zn (Decent), Cd (Good), Pb   (Good), Po (Poor)
+Rh | Ga (Decent),  Ag (Decent), Tl   (Decent)
+I | Se (Decent),  At (Decent)
+Rb |  
+La | Y (Good), Tb (Decent)
+Zr | Hf (Good)
+Pd | Pt (Good), Hg (Good)
+Cs |  
+Ba | Ra (Good)
+Nd | Sm (Decent), Eu (Good), Yb (Decent), Es (Decent), Fm (Decent), Md   (Decent)
+Pu | Tm (Poor)
+Th |  
+U | Np (Decent)
+
+
+
+</body>
+
+</html>
+
+
 [surrogates_and_candidates.json](https://github.com/user-attachments/files/18946891/surrogates_and_candidates.json)
 
 [[See Full Mapping Report Here]]
