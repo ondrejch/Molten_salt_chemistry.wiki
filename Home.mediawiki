@@ -66,6 +66,8 @@ Undergraduate research can be challenging due to high course loads and frequent 
 * [[Chemical Similarity Data]]
 * [[Concept Map 1/15/20205]]
 * [[Proposed Approach #1]]
+* [[Math for DeConverting Surrogates]]
+
 
 
 ==Resources==
