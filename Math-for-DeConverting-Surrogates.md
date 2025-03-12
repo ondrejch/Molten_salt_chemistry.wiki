@@ -70,7 +70,7 @@ In **Post Processor pt 2**, back calculations will be done to verify calculation
 
 - **Surrogate Phase Percent**:  
 
-  $$= \frac{\text{Moles of Phase} \times \text{Surrogate mole perc.}}{\text{Total Moles Surrogate}} $$  
+  $$= \frac{\text{Moles of Phase} \times \text{Phase Surrogate mole perc.}}{\text{Total Moles Surrogate}} $$  
 
 - **Element Mole Percent in Phase**:  
 
