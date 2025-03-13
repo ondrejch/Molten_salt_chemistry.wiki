@@ -2,7 +2,8 @@
 
 
 
-==Weekly updates for Thursday meetings==
+==Weekly updates for Thursday meetings==\
+* [[2025-03-13 to 2025-03-20]]
 * [[2025-03-06 to 2025-03-13]]
 * [[2025-02-27 to 2025-03-27]] 
 * [[2025-02-20 to 2025-02-27]]
