@@ -3,6 +3,7 @@
 
 
 ==Weekly updates for Thursday meetings==
+* [[2025-03-28 to 2025-04-03]]
 * [[2025-03-20 to 2025-03-27]]
 * [[2025-03-13 to 2025-03-20]]
 * [[2025-03-06 to 2025-03-13]]
@@ -53,11 +54,13 @@ Undergraduate research can be challenging due to high course loads and frequent 
 * [https://www.overleaf.com/read/xwbkyxbtzbmk#2d8454 Braden's PhD Research Outline]
 * [[Jorge's Research Plan]]
 * [[Sophie's Research Plan]]
+* [https://www.overleaf.com/project/67a38ee421e8d08c965ca176 Alex's PhD Research Plan]
 * [[Braden's Publication Plan]]
 
 ===Phase 1===
 ====Lit. Reviews====
 * [https://www.overleaf.com/read/fjznmxysggdg#bc46a4 MIT Loop Literature Review]
+* [https://www.overleaf.com/project/67ae3fe19459825785f6fa2d Alex's PhD Project Literature Review (Full)]
 
 ====Sanity Checks====
 *[[Redox Run, Flibe + UF4 with Hypo and Hyper Stochiometric F content]]
