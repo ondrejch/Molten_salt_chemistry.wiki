@@ -1,0 +1,6 @@
+## Action Items from the Last meeting
+
+### Alex
+* Read the relevant sections of Price's thesis and have some confusion about his second order differencing.
+  * Not clear to me how he is setting up his boundary conditions. Didn't spend a ton of time on it because it isn't super important for me, but would be good to know
+
