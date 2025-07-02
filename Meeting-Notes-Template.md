@@ -13,7 +13,7 @@
 * 
 
 ## Meeting Minutes
-* 
+
 
 
 ## New Action Items 
