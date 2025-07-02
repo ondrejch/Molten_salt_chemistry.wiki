@@ -1,47 +1,24 @@
-## Action Items from the Last Meeting
-### Braden
-* **Item 1**
-  *  _Explanation 1_
-* **Item 2**
-  * _Explanation 2_
-
-### Sophie
-* **Item 1**
-  * _Explanation 1_
-* **Item 2**
-  * _Explanation 2_
-## Jorge
-* **Item 1**
-  * _Explanation 1_
-* **Item 2**
-  * _Explanation 2_
-
-
-## Other Actions Taken this Week
-### Braden 
-* **Item 1**
-
-### Sophie
-* **Item 1**
+## Weekly Update
+### Alex
+*
 
 ### Jorge
-* **Item 1**
+*
 
+## Help/Questions
+### Alex
+* 
 
-## Questions for Upcoming Meeting
-* Question 1
+### Jorge
+* 
 
-# Meeting Notes M-D-YYYY
-* Start Notes Here 
+## Meeting Minutes
+* 
 
 
 ## New Action Items 
-### Braden
-* Action Items Here
-
-### Sophie
-* Action Items Here
+### Alex
+* 
 
 ### Jorge
-### Braden
-* Action Items Here
+* 
