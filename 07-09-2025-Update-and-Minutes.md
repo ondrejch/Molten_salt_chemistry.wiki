@@ -12,7 +12,7 @@
 
 ## Help/Questions
 ### Alex
-* 
+* Changed the "water" lattice object to just be the interior of the outermost SQC of the lattice fuel elements because when it gets inserted into the lattice it will be cut off in the z-axis accordingly. Is this okay?
 
 ### Jorge
 * 
