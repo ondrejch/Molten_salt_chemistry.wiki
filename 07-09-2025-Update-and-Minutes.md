@@ -15,8 +15,9 @@
 * Changed the "water" lattice object to just be the interior of the outermost SQC of the lattice fuel elements because when it gets inserted into the lattice it will be cut off in the z-axis accordingly. Is this okay?
 * This looks wrong but I can't figure out how to fill in the grey area
 ![lattice_xy](https://github.com/user-attachments/assets/8e1f8316-acbe-4ec8-b8b6-273b00dc11ba)
+![lattice_yz](https://github.com/user-attachments/assets/b51f60b8-e30a-4210-9a6e-79be3727b883)
 
-![lattice_yz](https://github.com/user-attachments/assets/cf6ff6a6-e443-4759-88b9-7be060554a14)
+
 
 ### Jorge
 * 
