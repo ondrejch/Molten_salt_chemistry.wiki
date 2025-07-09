@@ -30,7 +30,7 @@ Missing material in the VR1 model is probably supposed to be water. Sent new plo
 
 Something like 2% of reactor power is being put into the off-gas with radioactive species. It's worth looking at the idea of whether or not you want a SLOW removal of gas in order to maximize power. Maybe something like a long off-gas pipe in the facility that continues to dump heat into the reactor area. Of course, you then want to condense and capture non-gaseous materials (probably mega radioactive) before getting your clean gases near the detector. Neither MSRR and MCRE have a bubbler. 
 
-
+Doesn't seem like there's any need to meet with Clarno together as we agreed last meeting for Jorge to continue on what Braden was doing before he left. There are a couple of options with this and Alex can still talk to Clarno to check which one is best if Jorge doesn't have a specific idea of what he wants to work on
 
 ## New Action Items 
 ### Alex
@@ -39,3 +39,7 @@ Something like 2% of reactor power is being put into the off-gas with radioactiv
 
 ### Jorge
 * Get MSTDB access
+* Begin repeating what Braden had done 
+  * Figure out how to use the code in [this area of the GitHub](https://github.com/ondrejch/Molten_salt_chemistry/tree/main/FLiBe-TC/tcflibe). It should make a diagram of the phases in the salt based on fluorine potential
+  * If you can make a graph that is a success
+  * If you need any help ask Braden or Dr. Chvala, if this plan changes on Thursday after Alex talks to Dr. Clarno I'll edit this section
