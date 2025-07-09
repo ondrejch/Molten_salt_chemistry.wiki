@@ -26,12 +26,16 @@
 
 ## Meeting Minutes
 
+Missing material in the VR1 model is probably supposed to be water. Sent new plots to compare to, just got to fix what I broke.
+
+Something like 2% of reactor power is being put into the off-gas with radioactive species. It's worth looking at the idea of whether or not you want a SLOW removal of gas in order to maximize power. Maybe something like a long off-gas pipe in the facility that continues to dump heat into the reactor area. Of course, you then want to condense and capture non-gaseous materials (probably mega radioactive) before getting your clean gases near the detector. Neither MSRR and MCRE have a bubbler. 
 
 
 
 ## New Action Items 
 ### Alex
-* 
+* Keep working on paper
+* Fix VR1 core water issue
 
 ### Jorge
-* 
+* Get MSTDB access
