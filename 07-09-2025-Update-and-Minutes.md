@@ -6,7 +6,9 @@
 * Implementing facility caused some issues with the area above and below the core so I fixed some of the geometry
 * Began work on putting together the review paper, [link here](https://www.overleaf.com/read/qcbkdrgthcmm#0e97c1)
 ### Jorge
-*
+* still working on MSTDB access, it is proving to be a bit more complicated than expected
+* wondering if Alex and I should still try to set up a meeting with Dr. Clarno 
+
 
 
 
