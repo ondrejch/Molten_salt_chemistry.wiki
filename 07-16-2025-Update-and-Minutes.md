@@ -1,0 +1,28 @@
+## Weekly Update
+### Alex
+* VR1 facility implemented
+* VR1 fuel element updated to include correct water implementation (this was really annoying)
+* Big fan of OpenMC-Plotter
+  * Added to VR1 wiki to show how to use it
+* Met with Jorge to get MSTDB access and discuss next steps
+
+### Jorge
+*
+
+## Help/Questions
+### Alex
+* 
+
+### Jorge
+* 
+
+## Meeting Minutes
+
+
+
+## New Action Items 
+### Alex
+* 
+
+### Jorge
+* 
