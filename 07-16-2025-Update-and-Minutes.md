@@ -13,7 +13,7 @@
 
 ## Help/Questions
 ### Alex
-* Should the vertical channel material be radialchannel or cladding?
+* Should the vertical thickness of the vertical channel be the same as the radial one (0.1)?
 
 ### Jorge
 * 
