@@ -14,6 +14,10 @@
 ## Help/Questions
 ### Alex
 * Should the vertical thickness of the vertical channel be the same as the radial one (0.1)?
+* Unsure of if second red bar should be present for water channel
+<img width="1314" height="850" alt="redbar" src="https://github.com/user-attachments/assets/d353716f-61ea-433c-ba07-37eb8679a097" />
+
+
 
 ### Jorge
 * 
