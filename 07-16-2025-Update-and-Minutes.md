@@ -13,7 +13,7 @@
 
 ## Help/Questions
 ### Alex
-* 
+* Should the vertical channel material be radialchannel or cladding?
 
 ### Jorge
 * 
