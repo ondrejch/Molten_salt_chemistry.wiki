@@ -5,6 +5,7 @@
 * Big fan of OpenMC-Plotter
   * Added to VR1 wiki to show how to use it
 * Met with Jorge to get MSTDB access and discuss next steps
+* Expanded paper outline greatly and began work on the first section(s)
 
 ### Jorge
 *
