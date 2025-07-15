@@ -9,7 +9,8 @@
 * Expanded paper outline greatly and began work on the first section(s)
 
 ### Jorge
-*
+* setting up the FLiBe-TC area of Braden's code to be able to run a simulation and find a graph
+* unsure if i should continue with this specific project since I plan on talking to Dr. Clarno about starting a different project
 
 ## Help/Questions
 ### Alex
