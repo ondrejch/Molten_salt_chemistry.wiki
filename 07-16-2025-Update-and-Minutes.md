@@ -24,12 +24,26 @@
 * 
 
 ## Meeting Minutes
+Just implement grid under all lattice units to make sure it's always in the simulation
 
+Jorge is more than welcome to switch projects, Chvala emailed Clarno himself
 
+OpenMC-Plotter is nice but the wiki instructions should link to the GitHub so that non-Mac users can get it as well (maybe update instructions on VR1 as well)
+
+Bottom thickness of radial channel should be 0.1
+
+Radial channel should not be eating into fuel elements (obviously)
+
+Second "red line" in the picture above is fine, it's part of the grid and it should be in every element
+
+In the paper, you don't need to go report by report and elaborate on all of that. If there's super important ones, you can, but in general just talk about what is relevant and bring up citations and comments as you go. You can also cite and mention extensive reviews on the subject at the beginning as a disclaimer for people who want one of those
 
 ## New Action Items 
 ### Alex
-* 
+* Fix wiki description for openmc-plotter
+* Make it so middle 4 grid spots near radial channel must be water
+  * Make new water unit that has no grid plate to do this
+* Keep working on paper 
 
 ### Jorge
 * 
