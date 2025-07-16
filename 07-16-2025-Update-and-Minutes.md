@@ -26,7 +26,7 @@
 ## Meeting Minutes
 Just implement grid under all lattice units to make sure it's always in the simulation
 
-Jorge is more than welcome to switch projects, Chvala emailed Clarno himself
+Jorge is more than welcome to switch projects, Chvala emailed Clarno himself (thank you! -Jorge)
 
 OpenMC-Plotter is nice but the wiki instructions should link to the GitHub so that non-Mac users can get it as well (maybe update instructions on VR1 as well)
 
