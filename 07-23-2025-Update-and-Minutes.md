@@ -15,6 +15,8 @@
 ## Help/Questions
 ### Alex
 * In the lattice unit for the VR1 there's a source_lower_left and source_upper_right attribute that don't seem to be used. I can infer what they're for, but what should I do with them?
+* What's going on with all the absorption rod options? Can we go over them?
+* Feel free to leave review comments whenever on the paper (not pushing for it yet, though)
 
 ### Jorge
 * 
