@@ -14,7 +14,7 @@
 
 ## Help/Questions
 ### Alex
-* 
+* In the lattice unit for the VR1 there's a source_lower_left and source_upper_right attribute that don't seem to be used. I can infer what they're for, but what should I do with them?
 
 ### Jorge
 * 
