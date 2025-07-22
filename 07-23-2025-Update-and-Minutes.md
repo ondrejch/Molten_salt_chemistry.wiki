@@ -28,7 +28,8 @@
 
 ## New Action Items 
 ### Alex
-* Absorption rod class needs another core redefinition because if they're fully withdrawn we can't just have them be cut off
+* Get AbsRod implemented
+* Finish a section of the paper
 
 ### Jorge
 * 
