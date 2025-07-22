@@ -4,9 +4,10 @@
 * Added vertical channels to VR1
   * Required redefining the core location but that's fine
 * Fixed radial channel eating into fuel assemblies
+* Began work on the absorption rod class more. Seems like it will be the trickiest one
 * Fixed my GitHub linking
   * Previously did not attribute my commits to my GitHub account which was inconsequential but annoying
-  * All of the code I have written is not listed as unverified commits...
+  * All of the code I have written is listed as unverified commits...
 * Spending week at Pickle for ML training, so that's why I'm not here at this meeting
 
 ### Jorge
