@@ -1,6 +1,7 @@
 ## Weekly Update
 ### Alex
 * ML class was... I went to it
+* Weird bug where if you put a fuel assembly with an abs rod in the lattice structure, all subsequent cells are missing water
 
 ### Jorge
 *
