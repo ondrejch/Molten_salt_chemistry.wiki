@@ -24,10 +24,14 @@
 * Reason to use all 2k nuclides is bc they do decay into gases and stuff. Don't worry about the chemical transfer for them because you can just make that term zero
   * Probably rip the OpenMC library lookup stuff
 * The reason that you can't just manually burn a salt with another transition matrix is because of flux spectrum and distribution (somehow I did not realize this so I'm writing it)
+* Possible that the VR1 bug is just visual so try running it and seeing if particles get lost
 
 ## New Action Items 
 ### Alex
-* 
+* Make the VR1 code run
+* Find in OpenMC source code where they make the transition matrix and copy that
+  * Maybe run it in debug mode cause that may find it for you
+* VR1 control rod bug is FAKE and only exists in openmc-plotter
 
 ### Jorge
 * 
