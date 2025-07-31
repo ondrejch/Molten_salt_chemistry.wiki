@@ -8,7 +8,7 @@
 * Lots to discuss from my meeting with Shahbazi
   * Kept saying that you cannot "close the loop" in a CRAM solver
 ### Jorge
-*
+* 
 
 ## Help/Questions
 ### Alex
@@ -19,7 +19,11 @@
 
 ## Meeting Minutes
 
-
+* Take burned salt from SCALE, use OpenMC to populate the transition matrix yourself, then solve it manually
+  * Starting with burned salt is significant limitation
+* Reason to use all 2k nuclides is bc they do decay into gases and stuff. Don't worry about the chemical transfer for them because you can just make that term zero
+  * Probably rip the OpenMC library lookup stuff
+* The reason that you can't just manually burn a salt with another transition matrix is because of flux spectrum and distribution (somehow I did not realize this so I'm writing it)
 
 ## New Action Items 
 ### Alex
