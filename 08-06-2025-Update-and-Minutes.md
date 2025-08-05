@@ -6,6 +6,8 @@
 * Made the structure of the slides Shahbazi asked for
 * Did some VR1 debugging 
   * When we checked the built-in plotter for OpenMC it seemed like it was just a visual bug but upon revisiting it is still there
+* I have an iPad now so I can make nice equations and diagrams and such
+  * Not a necessary comment but I've been enjoying it a lot
 
 ### Jorge
 * 
