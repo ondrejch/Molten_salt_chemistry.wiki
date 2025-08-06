@@ -26,6 +26,8 @@ Hasn't read the paper but the way I'm formatting it is fine and I could even aff
 ## New Action Items 
 ### Alex
 * Finish drafting 
+* Add converter to put lattice inputs into strings
+* Fix whatever I did to the VR1 GitHub
 
 ### Jorge
 * 
