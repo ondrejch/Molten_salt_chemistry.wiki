@@ -20,12 +20,12 @@
 * 
 
 ## Meeting Minutes
-
+Hasn't read the paper but the way I'm formatting it is fine and I could even afford to add more specifics per paper if I wanted to
 
 
 ## New Action Items 
 ### Alex
-* 
+* Finish drafting 
 
 ### Jorge
 * 
