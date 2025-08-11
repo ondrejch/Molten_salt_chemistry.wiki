@@ -11,7 +11,7 @@
 
 ## Help/Questions
 ### Alex
-* 
+* Had some issues getting initial value of atom count in a volume to match from manual solve to OpenMC. Should be trivial
 
 ### Jorge
 * 
