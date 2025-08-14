@@ -2,14 +2,8 @@
 ### Alex
 *
 
-### Jorge
-*
-
 ## Help/Questions
 ### Alex
-* 
-
-### Jorge
 * 
 
 ## Meeting Minutes
@@ -20,5 +14,3 @@
 ### Alex
 * 
 
-### Jorge
-* 
