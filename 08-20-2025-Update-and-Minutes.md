@@ -16,12 +16,13 @@
 
 ## Help/Questions
 ### Alex
-* 
+* Why is there neon and nitrogen in my materials?
+  * Answer: probably just beta decay
 
 ## Meeting Minutes
 
 
 ## New Action Items 
 ### Alex
-* 
+* Keep going
 
