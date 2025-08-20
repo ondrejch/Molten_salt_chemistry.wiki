@@ -8,7 +8,8 @@
   * Yeah, OpenMC does it wrong somehow
 
 **Review Paper**
-* Wrote a bit on the paper. Took a break for about a week and a half and now I am able to think clearly
+* Wrote a bit on the paper
+* Took a break for about a week and a half and now I am able to think clearly so progress is coming
 
 **VR1**
 * Nothing :(
