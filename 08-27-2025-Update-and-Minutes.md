@@ -1,6 +1,17 @@
 ## Weekly Update
 ### Alex
+**PhD**
 *
+
+**Paper**
+* New ideas for things to add
+  * Comprehensive list of some sort of all mass transfer data/relations
+* Actually looks pretty decent at the moment, but it's long
+
+**VR1**
+* Fixed a couple of minuscule issues
+* Worked with Soha to make the readme accurate (it has not worked for months)
+  * There are some quirks with conda and venv that made us have to remove the OpenMC requirement from setup.py
 
 ## Help/Questions
 ### Alex
