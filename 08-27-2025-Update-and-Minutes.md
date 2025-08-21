@@ -1,7 +1,7 @@
 ## Weekly Update
 ### Alex
 **PhD**
-*
+* Meeting with Shahbazi hopefully
 
 **Paper**
 * New ideas for things to add
