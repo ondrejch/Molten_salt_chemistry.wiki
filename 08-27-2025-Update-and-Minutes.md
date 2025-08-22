@@ -16,6 +16,7 @@
 ## Help/Questions
 ### Alex
 * Is there any reason I should not be citing a master's thesis/phd dissertation? Like, is it better to find where the info is reproduced in a journal?
+* How do you think I should organize my mass transfer stuff?
 
 ## Meeting Minutes
 
