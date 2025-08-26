@@ -6,6 +6,8 @@
 **Paper**
 * New ideas for things to add
   * Comprehensive list of some sort of all mass transfer data/relations
+* Wrote a lot about mass transfer, started on interfacial area
+  * Definitely feel like I am understanding the concepts much more
 * Actually looks pretty decent at the moment, but it's long
 
 **VR1**
