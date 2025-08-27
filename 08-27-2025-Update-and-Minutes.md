@@ -2,6 +2,8 @@
 ### Alex
 **PhD**
 * Meeting with Shahbazi thurs
+* Going to talk about OpenMC transfer not working
+  * Maybe he can explain what's up
 
 **Paper**
 * New ideas for things to add
@@ -20,7 +22,7 @@
 * Is there any reason I should not be citing a master's thesis/phd dissertation? Like, is it better to find where the info is reproduced in a journal?
 * How do you think I should organize my mass transfer stuff?
 * I am in a class. Does it look useful to you?
-  * It does seem useful it just seems hard
+  * To me it does seem useful it just seems hard
 
 ## Meeting Minutes
 
