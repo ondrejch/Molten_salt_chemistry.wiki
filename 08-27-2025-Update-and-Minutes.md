@@ -25,10 +25,19 @@
   * To me it does seem useful it just seems hard
 
 ## Meeting Minutes
+definitely report the findings to openmc cause that's weird 
+cite a thesis
+who cares about no openmc requirement in setup.py
+you can put the mass transfer coeff in the appendix
 
+how are you doing to do the inverse solve at the end of the project?
+sensitivity study -> either simplify problem and analytic solve it (unlikely) or POD or something
 
+PHYSOR: MSR modeling is hard -> i'm trying to fix that so that we can learn about the reactor non-intrusively. explain how i would implement it and how i'm planning to manually solve it
 
 ## New Action Items 
 ### Alex
-* 
+* finish draft (real)
+* continue investigation of openmc
+* maybe drop class
 
