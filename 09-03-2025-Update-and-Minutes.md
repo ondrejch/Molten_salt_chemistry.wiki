@@ -5,6 +5,7 @@
   * Discovered OpenMC issue -> doing background tests to figure out what's wrong while I continue work
   * Learned more about OpenMC in general and how to get it to run faster (thank god)
 * "Compartment model" seems like a very good thing to look into as it does model what I'm doing
+  * https://en.wikipedia.org/wiki/Compartmental_models_(epidemiology)
 
 **Review Paper**
 * Still writing, very close to a rough draft
