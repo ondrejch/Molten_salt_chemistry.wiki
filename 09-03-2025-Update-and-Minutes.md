@@ -23,7 +23,8 @@
 * 
 
 ## Meeting Minutes
-
+AI code changes mainly to do with documentation
+talk about plugging in paper: mention it and say its a thing basically
 
 
 ## New Action Items 
