@@ -1,6 +1,6 @@
 ## Weekly Update
 ### Alex
-**PhD*
+**PhD**
 * Met with Shahbazi for three hours
   * Discovered OpenMC issue -> doing background tests to figure out what's wrong while I continue work
   * Learned more about OpenMC in general and how to get it to run faster (thank god)
