@@ -6,6 +6,8 @@
   * Learned more about OpenMC in general and how to get it to run faster (thank god)
 * "Compartment model" seems like a very good thing to look into as it does model what I'm doing
   * https://en.wikipedia.org/wiki/Compartmental_models_(epidemiology)
+* Gas Line Plugging in Molten Salt Reactors and Its Mitigation
+  * https://www.overleaf.com/project/68b85fdc93e09128dafcc812
 
 **Review Paper**
 * Still writing, very close to a rough draft
