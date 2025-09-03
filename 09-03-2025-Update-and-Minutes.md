@@ -29,5 +29,9 @@ talk about plugging in paper: mention it and say its a thing basically
 
 ## New Action Items 
 ### Alex
-* 
+* fix the VR1 VC and abs rod definitions
+* get paper draft out
+  * add the stuff we said we'd add
+* see if compartment model actually matters
+* analyze batch run results
 
