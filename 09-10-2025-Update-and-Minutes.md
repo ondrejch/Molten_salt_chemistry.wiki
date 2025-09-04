@@ -8,6 +8,9 @@
 * Somewhat skeptical of the premise due to physical uncertainty
 
 **Review Paper**
+* Found an error in a Price paper
+  * Way he treats evolution of interfacial area is wrong
+
 
 **VR1**
 
