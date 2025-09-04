@@ -1,6 +1,15 @@
 ## Weekly Update
 ### Alex
-*
+**PhD**
+* Met with Dr. Clarno
+  * He strongly supports testing the OpenMC algorithms and writing a paper on them, likely because of his experience trying to ORNL what's wrong with SCALE
+* He also thinks doing a progressive addition of fidelity to my system is a good idea which I agree with
+  * IE take a super simple system still (2 volume) and just add graphite migration and see what happens there
+* Somewhat skeptical of the premise due to physical uncertainty
+
+**Review Paper**
+
+**VR1**
 
 ## Help/Questions
 ### Alex
