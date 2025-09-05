@@ -8,8 +8,9 @@
 * Somewhat skeptical of the premise due to physical uncertainty
 
 **Review Paper**
-* Found an error in a Price paper
-  * Way he treats evolution of interfacial area is wrong
+* Might be getting scope creeped but I'm not sure
+  * Considering adding in section about wall deposition for aerosols in the off-gas system
+  * Considering adding table of solubility data like Henry's constants
 
 
 **VR1**
