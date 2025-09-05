@@ -13,6 +13,7 @@
 
 
 **VR1**
+* It's looking rough the way I've been coding it
 
 ## Help/Questions
 ### Alex
