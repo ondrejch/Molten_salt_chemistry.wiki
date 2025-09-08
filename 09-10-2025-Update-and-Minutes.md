@@ -12,12 +12,15 @@
   * All reports seem to deal with these things in terms of concentration. This is potentially a problem because we are interested in simulating gamma spectroscopy, meaning we definitely want atom counts
   * But maybe it's fine because we will know the total volume of gases in the off-gas tank? If you do it anywhere else though it won't work
   * Another concern is that we definitely do not know the value of any of the concentrations at the interfaces of these locations (graphite and bubbles), however we can probably just calculate it by knowing the flux/power of the reactor?
+
 ##
+
 **Review Paper**
 * Might be getting scope creeped but I'm not sure
   * Considering adding in section about wall deposition for aerosols in the off-gas system
   * Considering adding table of solubility data like Henry's constants
 
+##
 
 **VR1**
 * It's looking rough the way I've been coding it
