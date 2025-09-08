@@ -4,6 +4,7 @@
 * Met with Dr. Clarno
   * He strongly supports testing the OpenMC algorithms and writing a paper on them, likely because of his experience trying to ORNL what's wrong with SCALE
   * Got batch results from TACC for this
+  * Dr. Gentry pointed me in the direction of some papers that could help with this (and my own model)
 * He also thinks doing a progressive addition of fidelity to my system is a good idea which I agree with
   * IE take a super simple system still (2 volume) and just add graphite migration and see what happens there
 * Somewhat skeptical of the premise of the thesis due to physical uncertainty
