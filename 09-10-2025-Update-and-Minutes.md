@@ -7,6 +7,10 @@
 * He also thinks doing a progressive addition of fidelity to my system is a good idea which I agree with
   * IE take a super simple system still (2 volume) and just add graphite migration and see what happens there
 * Somewhat skeptical of the premise of the thesis due to physical uncertainty
+* Started working on the actual math, some things I've noticed
+  * All reports seem to deal with these things in terms of concentration. This is potentially a problem because we are interested in simulating gamma spectroscopy, meaning we definitely want atom counts
+  * But maybe it's fine because we will know the total volume of gases in the off-gas tank? If you do it anywhere else though it won't work
+  * Another concern is that we definitely do not know the value of any of the concentrations at the interfaces of these locations (graphite and bubbles), however we can probably just calculate it by knowing the flux/power of the reactor?
 
 **Review Paper**
 * Might be getting scope creeped but I'm not sure
