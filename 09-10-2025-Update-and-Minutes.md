@@ -30,7 +30,7 @@
 * We definitely do not know the value of any of the concentrations at the interfaces of these locations... what to do?
 
 ## Meeting Minutes
-
+* idea: do sample calculation of mass transfer within regions and see if interface is appreciable different that you can just do bulk stuff such as j = ka(C_bulk1 - C_bulk2)
 
 
 ## New Action Items 
