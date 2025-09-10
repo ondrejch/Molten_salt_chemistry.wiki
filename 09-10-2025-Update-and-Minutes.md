@@ -27,7 +27,7 @@
 
 ## Help/Questions
 ### Alex
-* 
+* We definitely do not know the value of any of the concentrations at the interfaces of these locations... what to do?
 
 ## Meeting Minutes
 
