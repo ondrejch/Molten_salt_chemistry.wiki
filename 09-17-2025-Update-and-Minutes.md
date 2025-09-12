@@ -16,6 +16,7 @@ I also talked for a while with Andres. He was pretty helpful and he told me abou
 ##
 
 **VR1**
+What is a damper? It seems to be only in the control rod assemblies but it's not in the control rod "universe" which is confusing me. 
 
 ## Help/Questions
 ### Alex
