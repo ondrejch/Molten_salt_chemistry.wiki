@@ -17,6 +17,15 @@ See final paragraph of above
 
 ##
 
+**OpenMC Integrator Investigation**
+
+I guess I have a 4th thing now kind of. I have created a correlation matrix to prove that the only thing that affects the accuracy of the transfer rate is the integrator. It's shown below. This can serve as a mathematical (kind of) motivation for writing a short paper about what's going wrong
+
+<img width="647" height="539" alt="image" src="https://github.com/user-attachments/assets/041482b5-5e95-47e7-9537-e35139f40ea1" />
+
+
+##
+
 **VR1**
 
 What is a damper? It seems to be only in the control rod assemblies but it's not in the control rod "universe" which is confusing me. 
