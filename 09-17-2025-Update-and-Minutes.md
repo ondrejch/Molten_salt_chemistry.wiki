@@ -21,6 +21,8 @@ See final paragraph of above
 
 What is a damper? It seems to be only in the control rod assemblies but it's not in the control rod "universe" which is confusing me. 
 
+I have restructured the way the lattice units are organized and it seems to have fixed all the bugs
+
 ## Help/Questions
 ### Alex
 * 
