@@ -8,9 +8,9 @@ Alternatively, you can make a third region on the other side of the pore space a
 
 He kept emphasizing the idea that boundary conditions and limits are the main thing you should worry about, so I'm gonna take that to heart. He also kept asking if I had a function that describes the xenon behavior in the pore, which I don't, but I imagine that it is governed primarily by pressure and he advised to use Henry's law (which people already do in the literature)
 
-I also talked for a while with Andres. He was pretty helpful and he told me about his work at Argonne during which he compiled an extensive list of mass transfer correlations which I may include in the paper and make him a co-author because it's a lot of work. He agrees that what is likely best is to start with a transient and pore space at 0 concentration. He gave me some documents with mass transfer [here](https://docs.google.com/document/d/1oQbVYK3VDR2JJETEbZGTDN0ouQ0030BIds1TDvytP5s/edit?tab=t.0) and [here](https://docs.google.com/document/d/1Hrlno8qgUGBp_KGroZ9noRAAeQrjSLadV-i-crrFAgk/edit?tab=t.4msb1hjezyw0)
-
 Shahbazi told me to make a flowing loop in OpenMC and include an off-gas for PHYSOR. He said to include stuff about what solver/algorithm you should use to do it (AKA not the ones in OpenMC that don't work, discuss how you have to use CRAM or some other rational solver because of the eigenvalues, etc) and that he wants to help me write it
+
+I also talked for a while with Andres. He was pretty helpful and he told me about his work at Argonne during which he compiled an extensive list of mass transfer correlations which I may include in the paper and make him a co-author because it's a lot of work. He agrees that what is likely best is to start with a transient and pore space at 0 concentration. He gave me some documents with mass transfer [here](https://docs.google.com/document/d/1oQbVYK3VDR2JJETEbZGTDN0ouQ0030BIds1TDvytP5s/edit?tab=t.0) and [here](https://docs.google.com/document/d/1Hrlno8qgUGBp_KGroZ9noRAAeQrjSLadV-i-crrFAgk/edit?tab=t.4msb1hjezyw0)
 
 ##
 
