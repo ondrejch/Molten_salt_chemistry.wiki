@@ -41,7 +41,7 @@ This is some sort of predictor-correct Runge-Kutta 4th order method with that co
 
 What is a damper? It seems to be only in the control rod assemblies but it's not in the control rod "universe" which is confusing me. 
 
-I have restructured the way the lattice units are organized and it seems to have fixed all the bugs
+I have restructured the way the lattice units are organized and it seems to have fixed all the bugs. I haven't closed the related issues because I didn't test it fully yet but it looks good. Yippee!
 
 ## Help/Questions
 ### Alex
