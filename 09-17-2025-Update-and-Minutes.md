@@ -10,6 +10,8 @@ He kept emphasizing the idea that boundary conditions and limits are the main th
 
 I also talked for a while with Andres. He was pretty helpful and he told me about his work at Argonne during which he compiled an extensive list of mass transfer correlations which I may include in the paper and make him a co-author because it's a lot of work. He agrees that what is likely best is to start with a transient and pore space at 0 concentration. He gave me some documents with mass transfer [here](https://docs.google.com/document/d/1oQbVYK3VDR2JJETEbZGTDN0ouQ0030BIds1TDvytP5s/edit?tab=t.0) and [here](https://docs.google.com/document/d/1Hrlno8qgUGBp_KGroZ9noRAAeQrjSLadV-i-crrFAgk/edit?tab=t.4msb1hjezyw0)
 
+Shahbazi told me to make a flowing loop in OpenMC and include an off-gas for PHYSOR. He said to include stuff about what solver/algorithm you should use to do it (AKA not the ones in OpenMC that don't work, discuss how you have to use CRAM or some other rational solver because of the eigenvalues, etc) and that he wants to help me write it
+
 ##
 
 **Review Paper**
@@ -20,7 +22,7 @@ See final paragraph of above
 
 **OpenMC Integrator Investigation**
 
-I guess I have a 4th thing now kind of. I have created a correlation matrix to prove that the only thing that affects the accuracy of the transfer rate is the integrator. It's shown below. This can serve as a mathematical (kind of) motivation for writing a short paper about what's going wrong
+I guess I have a 4th thing now kind of. I have created a correlation matrix to prove that the only thing that affects the accuracy of the transfer rate is the integrator. It's shown below. This can serve as a mathematical (kind of) motivation for writing a short paper about what's going wrong. I sent it to Shahbazi and he liked it
 
 <img width="647" height="539" alt="image" src="https://github.com/user-attachments/assets/041482b5-5e95-47e7-9537-e35139f40ea1" />
 
