@@ -53,5 +53,14 @@ I have restructured the way the lattice units are organized and it seems to have
 
 ## New Action Items 
 ### Alex
-* 
+
+**From Last Week**
+
+* reformat the solving section so that it talks about LWRs/CRAM first and then give an example of the MSR thing
+  * show tiled matrix version of the different GBRs with some sort of diagram
+* final section start sketching methodology
+* add that in future work we will implement into toy problem, then into MSR problem, then use reduced order methods to turn it into something that works with a real system. can also constrain the parameters experimentally (probably should do that)
+
+**New** 
+
 
