@@ -1,5 +1,4 @@
-## Weekly Update
-### Alex
+## Alex Weekly Update
 **PhD**
 
 
@@ -15,8 +14,9 @@
 
 **VR1**
 
+##
+
 ## Help/Questions
-### Alex
 * 
 
 ## Meeting Minutes
@@ -24,6 +24,5 @@
 
 
 ## New Action Items 
-### Alex
 * 
 
