@@ -66,4 +66,5 @@ Also be very careful with numerical precision and values being the same -> can e
 
 **New** 
 * Look into compartment modeling
+* Take a look at [this](https://www.sciencedirect.com/science/article/pii/S002954932300239X?via%3Dihub) for motivation for mass transfer loop that i'm going to try for PHYSOR (mass transfer as in flow not as in to graphite)
 
