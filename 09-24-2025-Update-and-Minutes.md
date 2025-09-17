@@ -1,5 +1,4 @@
-## Weekly Update
-### Alex
+## Alex Weekly Update
 **PhD**
 
 
