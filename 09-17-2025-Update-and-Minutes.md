@@ -49,6 +49,9 @@ I have restructured the way the lattice units are organized and it seems to have
 
 ## Meeting Minutes
 
+On startup transients: be ready for the first time trying this for it to explode. Usually what you want is to get it to steady-state from startup and then save those values for the next runs instead of doing it every time. Evey if you do get it to perfectly converge at steady-state, if you then feed it those values it will probably just instantly go to steady-state or do something weird instead of modeling a real transient. 
+
+Also be very careful with numerical precision and values being the same -> can end up with one sig fig or even no sig figs, so definitely use other people's solvers whenever you can like scipy or whatever
 
 
 ## New Action Items 
