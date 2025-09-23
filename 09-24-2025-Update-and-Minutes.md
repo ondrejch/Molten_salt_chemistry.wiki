@@ -1,7 +1,7 @@
 ## Alex Weekly Update
 **PhD**
 
-Working on mass flow loop, seems to work fine but it takes a truly incomprehensible amount of time so I'm not sure what's going on there to be honest
+Working on mass flow loop, seems to work fine but it takes a truly incomprehensible amount of time so I'm not sure what's going on there to be honest but the 0.1 second "manual" CRAM solve gives an identical answer to like 8 decimal places so ?
 
 ##
 
