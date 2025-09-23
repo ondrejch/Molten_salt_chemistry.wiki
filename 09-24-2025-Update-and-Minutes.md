@@ -3,7 +3,7 @@
 
 Working on mass flow loop, seems to work fine but it takes a truly incomprehensible amount of time so I'm not sure what's going on there to be honest but the 0.1 second "manual" CRAM solve gives an identical answer to like 8 decimal places so ?
 
-Also have to do this in a notebook/use __main__ because of the tactical nuke that gets dropped every time I try to use IndependentOperator even though it is still taking like half an hour to run
+Also have to do this in a notebook/use __main__() because of the tactical nuke that gets dropped every time I try to use IndependentOperator even though it is still taking like half an hour to run
 
 ##
 
@@ -16,7 +16,7 @@ Draft is finally complete
 **OpenMC Integrator**
 
 Insanely frustrating bug that's not allowing me to use IndependentOperator because it somehow starts a bunch of new processes seemingly from the beginning of the file every time I try to integrate. 
-Doesn't happen if I call integrate inside of a function, which makes no sense so I've just created a __main__ that allows it to work
+Doesn't happen if I call integrate inside of a function, which makes no sense so I've just created a __main__() that allows it to work
 
 <img width="914" height="618" alt="Screenshot 2025-09-15 at 14 05 15" src="https://github.com/user-attachments/assets/4028f824-bdec-40a1-956e-24a304909e86" />
 
