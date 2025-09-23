@@ -1,10 +1,13 @@
 ## Alex Weekly Update
 **PhD**
 
+Working on mass flow loop, seems to work fine but it takes a truly incomprehensible amount of time so I'm not sure what's going on there to be honest
 
 ##
 
 **Review Paper**
+
+Draft is finally complete
 
 ##
 
@@ -15,10 +18,13 @@ Doesn't happen if I call integrate inside of a function, which makes no sense
 
 <img width="914" height="618" alt="Screenshot 2025-09-15 at 14 05 15" src="https://github.com/user-attachments/assets/4028f824-bdec-40a1-956e-24a304909e86" />
 
+ANYWAY it turns out that it is indeed only the transfer rates that mess it up. My prediction is that the predictor corrector from the 4th order lie group methods is creating a matrix where your terms are not all diagonal as they are supposed to be which means that when you add in the transfer rates the matrix becomes wrong. This would make sense from a coding perspective as the transfer rates are only added to the burnup matrix AFTER the matrix function is applied
 
 ##
 
 **VR1**
+
+Seem to have fixed the bugs and also I added in some functions to better parse the inputs of variable control rod heights and vertical channel diameters 
 
 ##
 
