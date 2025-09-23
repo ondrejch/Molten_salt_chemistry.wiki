@@ -3,7 +3,7 @@
 
 Working on mass flow loop, seems to work fine but it takes a truly incomprehensible amount of time so I'm not sure what's going on there to be honest but the 0.1 second "manual" CRAM solve gives an identical answer to like 8 decimal places so ?
 
-Also have to do this in a notebook/use __main__ because of the tactical nuke that gets dropped every time I try to use IndependentOperator
+Also have to do this in a notebook/use __main__ because of the tactical nuke that gets dropped every time I try to use IndependentOperator even though it is still taking like half an hour to run
 
 ##
 
