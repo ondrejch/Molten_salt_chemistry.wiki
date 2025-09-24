@@ -42,7 +42,7 @@ For example, the lattice string "\[\['v56','6_15','6','v12_6'\]\]" will generate
 * 
 
 ## Meeting Minutes
-
+try dumping the matrix out for cf4 and predictor to make sure they are identical (they should be)
 
 
 ## New Action Items 
