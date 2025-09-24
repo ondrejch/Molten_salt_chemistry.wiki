@@ -21,7 +21,7 @@ need like a sentence or two about how i'm going to do the flow modeling
 Insanely frustrating bug that's not allowing me to use IndependentOperator because it somehow starts a bunch of new processes seemingly from the beginning of the file every time I try to integrate. 
 Doesn't happen if I call integrate inside of a function, which makes no sense so I've just created a __main__() that allows it to work
 
-<img width="914" height="618" alt="Screenshot 2025-09-15 at 14 05 15" src="https://github.com/user-attachments/assets/4028f824-bdec-40a1-956e-24a304909e86" />
+<img width="1316" height="774" alt="Screenshot 2025-09-19 at 11 24 46" src="https://github.com/user-attachments/assets/42f8d64a-d564-4bf9-b4d1-503f53ab025c" />
 
 ANYWAY it turns out that it is indeed only the transfer rates that mess it up. My prediction is that the predictor corrector from the 4th order lie group methods is creating a matrix where your terms are not all diagonal as they are supposed to be which means that when you add in the transfer rates the matrix becomes wrong. This would make sense from a coding perspective as the transfer rates are only added to the burnup matrix AFTER the matrix function is applied
 
