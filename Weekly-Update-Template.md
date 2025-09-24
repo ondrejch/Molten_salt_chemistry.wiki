@@ -8,10 +8,6 @@
 
 ##
 
-**OpenMC Integrator**
-
-##
-
 **VR1**
 
 ##
