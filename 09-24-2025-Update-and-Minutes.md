@@ -29,7 +29,12 @@ ANYWAY it turns out that it is indeed only the transfer rates that mess it up. M
 
 **VR1**
 
-Seem to have fixed the bugs and also I added in some functions to better parse the inputs of variable control rod heights and vertical channel diameters 
+Seem to have fixed the bugs and also I added in some functions to better parse the inputs of variable control rod heights and vertical channel diameters.
+
+For example, the lattice string "[['v56','6_15','6','v12_6']]" will generate the configuration shown below
+
+<img width="575" height="529" alt="Screenshot 2025-09-24 at 10 04 53" src="https://github.com/user-attachments/assets/82ffcd41-069d-4263-abf3-cbb3399bc373" />
+
 
 ##
 
