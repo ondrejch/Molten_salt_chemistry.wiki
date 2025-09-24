@@ -12,7 +12,6 @@ There's been some deliberation over how to model the flow of xenon generated in 
 **Review Paper**
 
 Draft is finally complete***
-need like a sentence or two about how i'm going to do the flow modeling
 
 ##
 
@@ -44,7 +43,13 @@ For example, the lattice string "\[\['v56','6_15','6','v12_6'\]\]" will generate
 ## Meeting Minutes
 try dumping the matrix out for cf4 and predictor to make sure they are identical (they should be)
 
+giant miscommunication: we are not modeling the flow whatsoever. that means no pipes, just salt. at first i thought this was not going to work but if you think about it for more than 30 seconds you realize that the parameters that change throughout the loop matter for only specific processes. in those cases, you can just use the parameters anyway without including any sort of dimensionality
+
+the PHYSOR paper isnt such a bad idea, though. can still make a loop and use it to test if flow speed effects isotopics and/or compare to the 0-d version
 
 ## New Action Items 
-* 
+* fix review paper to make sure there are no accidental mentions of dimensionality
+* guess we are doing just salt to graphite solve and try to make that a matrix solve
+* look at vr1 gui and see what it's doing
+* try to openmc.run the vr1
 
