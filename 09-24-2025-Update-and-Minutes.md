@@ -5,11 +5,14 @@ Working on mass flow loop, seems to work fine but it takes a truly incomprehensi
 
 Also have to do this in a notebook/use __main__() because of the tactical nuke that gets dropped every time I try to use IndependentOperator even though it is still taking like half an hour to run
 
+There's been some deliberation over how to model the flow of xenon generated in the core as a transient. It seems that most codes that deal with this stuff create their system in terms of concentration or density. This would make sense. It seems like maybe what you'd want to do is just have the flow rate of the species be (concentration) * (mass flow rate) which makes sense intuitively but my colleagues are not completely sure how to do it
+
 ##
 
 **Review Paper**
 
-Draft is finally complete
+Draft is finally complete***
+need like a sentence or two about how i'm going to do the flow modeling
 
 ##
 
