@@ -50,7 +50,7 @@ the PHYSOR paper isnt such a bad idea, though. can still make a loop and use it 
 ## New Action Items 
 * fix review paper to make sure there are no accidental mentions of dimensionality
 * also need to create a diagram of the proposed system instead of reusing e and s
-* review paper include more comprehensive equation for the actual mass transfer process (aka including henry's)
+* review paper include more comprehensive equation for the actual mass transfer process (aka including henry's) and also include some of andres stuff
 * guess we are doing just salt to graphite solve and try to make that a matrix solve
 * look at vr1 gui and see what it's doing
 * try to openmc.run the vr1
