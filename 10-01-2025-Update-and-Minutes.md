@@ -8,6 +8,8 @@ successfully recreated mass transfer coeff from ornl-4069 using their methodolog
 
 **Review Paper**
 
+Draft done, awaiting feedback. It's not even close to perfect or anything of the sort so I expect to make a lot of edits
+
 ##
 
 **OpenMC Integrator**
