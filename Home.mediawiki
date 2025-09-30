@@ -39,7 +39,7 @@ Undergraduate research can be challenging due to high course loads and frequent 
 ===Phase 1===
 ====Lit. Reviews====
 * [https://www.overleaf.com/read/fjznmxysggdg#bc46a4 MIT Loop Literature Review]
-* [https://www.overleaf.com/project/67ae3fe19459825785f6fa2d Alex's PhD Project Literature Review (Full)]
+* [https://www.overleaf.com/read/wrtzcqtsryxm#26c5dc Alex's PhD Project Literature Review (Full)]
 
 ====Sanity Checks====
 *[[Redox Run, Flibe + UF4 with Hypo and Hyper Stochiometric F content]]
