@@ -30,9 +30,43 @@ It runs and gives reasonable k-eff, no real new updates though
 * 
 
 ## Meeting Minutes
-
+include the idea of segmenting core into end of the methodology and say we can check if it matters
 
 
 ## New Action Items 
-* 
+
+checklist for paper
+
+##
+
+> While LWRs must remove their fuel rod when the pressure gets too higher,
+
+* there is a lot of basic grammar issues, missing words, etc. please fix them. I originally thought these are just quick notes, so I was not worried about it
+
+* Also fix unspecific informal speech:
+> Due to its enormous neutron absorption cross-section
+It shoudl say something like "Due to its large thermal neutron absorption cross-section (xx b) .. "
+
+* What is "reactor efficiency"?  I guess you mean neutron economy. 
+> This lowers reactor efficiency but also causes power adjustment to be more difficult as the built up xenon in the system will cause a delayed reactivity control response.
+
+*I cannot quite parse " will cause a delayed reactivity control response"
+Do you mean delayed reactivity increase?
+
+
+* For section 3, maybe you should include Price's paper where he claims he solved the issue
+https://doi.org/10.1016/j.anucene.2020.107535
+"We believe that our model is the first model that is capable of doing fitting both startup and shutdown xenon behavior of the MSRE using a single set of parameters."
+
+* Section 4 - state early on that each GBR is assumed as homogeneous in nuclide number density. It may be obvious but needs to be stated.
+
+* UF4 -> UF\textsubscript{4}
+
+* Experimental reports suggest it is almost certain that iodine volatilizes. 
+PARTIALLY volatilizes. We still dont know to what extent.
+
+* Add unbreakable spaces "~" in front of Figures, Tables, Equations, etc., e.g.:
+Figure~\ref{fig:geng_flibe} [..]
+
+
 
