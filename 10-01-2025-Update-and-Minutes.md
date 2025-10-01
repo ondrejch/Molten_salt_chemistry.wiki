@@ -22,6 +22,8 @@ Relegated to weekend work, will not have a section on following updates
 
 **VR1**
 
+It runs and gives reasonable k-eff, no real new updates though
+
 ##
 
 ## Help/Questions
