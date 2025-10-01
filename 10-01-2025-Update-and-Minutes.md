@@ -60,13 +60,7 @@ https://doi.org/10.1016/j.anucene.2020.107535
 
 * Section 4 - state early on that each GBR is assumed as homogeneous in nuclide number density. It may be obvious but needs to be stated.
 
-* UF4 -> UF\textsubscript{4}
 
-* Experimental reports suggest it is almost certain that iodine volatilizes. 
-PARTIALLY volatilizes. We still dont know to what extent.
-
-* Add unbreakable spaces "~" in front of Figures, Tables, Equations, etc., e.g.:
-Figure~\ref{fig:geng_flibe} [..]
 
 
 
