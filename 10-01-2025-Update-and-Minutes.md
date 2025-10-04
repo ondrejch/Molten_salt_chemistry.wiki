@@ -50,7 +50,7 @@ It shoudl say something like "Due to its large thermal neutron absorption cross-
 * What is "reactor efficiency"?  I guess you mean neutron economy. 
 > This lowers reactor efficiency but also causes power adjustment to be more difficult as the built up xenon in the system will cause a delayed reactivity control response.
 
-*I cannot quite parse " will cause a delayed reactivity control response"
+* I cannot quite parse " will cause a delayed reactivity control response"
 Do you mean delayed reactivity increase?
 
 
