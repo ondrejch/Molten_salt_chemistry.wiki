@@ -43,14 +43,6 @@ add the appendix from andres, maybe i can ask him to do that?
 
 ##
 
-> While LWRs must remove their fuel rod when the pressure gets too higher,
-
-* there is a lot of basic grammar issues, missing words, etc. please fix them. I originally thought these are just quick notes, so I was not worried about it
-
-* Also fix unspecific informal speech:
-> Due to its enormous neutron absorption cross-section
-It shoudl say something like "Due to its large thermal neutron absorption cross-section (xx b) .. "
-
 * What is "reactor efficiency"?  I guess you mean neutron economy. 
 > This lowers reactor efficiency but also causes power adjustment to be more difficult as the built up xenon in the system will cause a delayed reactivity control response.
 
