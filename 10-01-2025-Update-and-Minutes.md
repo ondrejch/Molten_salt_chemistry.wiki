@@ -37,6 +37,10 @@ include the idea of segmenting core into end of the methodology and say we can c
 
 checklist for paper
 
+add my GBR image that i still haven't made
+
+add the appendix from andres, maybe i can ask him to do that?
+
 ##
 
 > While LWRs must remove their fuel rod when the pressure gets too higher,
