@@ -16,6 +16,8 @@ Fixed grammar and stuff
 
 Added section on viscosity because there is some unexpectedly freaky stuff going on with that
 
+Last things: cite a shahbazi MARC paper and make the appendix
+
 
 ##
 
