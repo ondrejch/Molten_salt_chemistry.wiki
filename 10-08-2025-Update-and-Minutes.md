@@ -33,6 +33,8 @@ Last things: cite a shahbazi MARC paper and make the appendix
 
 ## Meeting Minutes
 
+one sentence comment on how the method is consistent with all the references except for price
+
 
 
 ## New Action Items 
