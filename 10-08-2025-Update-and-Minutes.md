@@ -14,11 +14,8 @@ Did some tests, results that don't quite make sense to me:
 
 Fixed grammar and stuff
 
-check on specific sentence from early modeling "!!"
-
 Added section on viscosity because there is some unexpectedly freaky stuff going on with that
 
-I strongly disagree with Price's choice for viscosity, but I already talk about his model a lot. Should I comment on it or should I leave it out of the review?
 
 ##
 
@@ -27,7 +24,10 @@ I strongly disagree with Price's choice for viscosity, but I already talk about 
 ##
 
 ## Help/Questions
-* 
+
+* I strongly disagree with Price's choice for viscosity, but I already talk about his model a lot. Should I comment on it or should I leave it out of the review?
+* check on specific sentence from early modeling "!!"
+
 
 ## Meeting Minutes
 
