@@ -54,9 +54,5 @@ Do you mean delayed reactivity increase?
 https://doi.org/10.1016/j.anucene.2020.107535
 "We believe that our model is the first model that is capable of doing fitting both startup and shutdown xenon behavior of the MSRE using a single set of parameters."
 
-* Section 4 - state early on that each GBR is assumed as homogeneous in nuclide number density. It may be obvious but needs to be stated.
-
-
-
 
 
