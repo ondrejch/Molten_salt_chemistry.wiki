@@ -24,8 +24,11 @@ Nothing to report
 
 ## Meeting Minutes
 
-Loop behavior definitely weird, advises to do something you can solve analytically and add pipes maybe to make sure it's behaving as expected
+Loop behavior definitely weird, advises to do something you can solve analytically
 
+add pipes maybe to make sure it's behaving as expected
+
+Do just like one isotope test or something
 
 ## New Action Items 
 * 
