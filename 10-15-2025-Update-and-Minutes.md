@@ -24,6 +24,7 @@ Nothing to report
 
 ## Meeting Minutes
 
+Loop behavior definitely weird, advises to do something you can solve analytically and add pipes maybe to make sure it's behaving as expected
 
 
 ## New Action Items 
