@@ -17,6 +17,7 @@
 ## Mina Weekly Update
 
 ### Help/Questions
+*
 
 ## Meeting Minutes
 
