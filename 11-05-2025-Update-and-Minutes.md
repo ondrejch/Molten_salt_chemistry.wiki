@@ -20,7 +20,7 @@ Working on understanding some of the math involved to get an intuition of how th
 
 **Review Paper**
 
-~~Andres has done some stuff~~
+~~Andres has done some stuff~~ never mind, wishful thinking
 
 ##
 
