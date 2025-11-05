@@ -45,6 +45,11 @@ Paper is "done," Dr. Mascolino had a lot of edits and things he didn't like so I
 
 ## Meeting Minutes
 
+Chvala and Mina spoke for like over an hour and I was probably supposed to be taking notes here but I wasn't. 
+
+Seems like the gist is that she is more or less picking up where Braden left off and her main task this week is probably just to get FactSage and/or Thermochimica to run literally anything and see that it works and after that to maybe figure out some solid iodine properties or whatever I don't know
+
+
 
 
 ## New Action Items 
