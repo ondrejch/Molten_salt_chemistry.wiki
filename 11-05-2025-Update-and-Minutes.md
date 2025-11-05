@@ -14,7 +14,7 @@ I have a progression problem strategy:
 * 2 GBRs with changing km value and changing flux and calculation of other salt parameters
 * Done-ish?
 
-Working on understanding some of the math involved to get an intuition of how things will be have. Sort of related to the PHYSOR situation
+Working on understanding some of the math involved to get an intuition of how things will behave. Sort of related to the PHYSOR situation
 
 ##
 
