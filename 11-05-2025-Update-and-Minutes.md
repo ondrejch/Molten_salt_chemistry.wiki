@@ -5,6 +5,11 @@ Made some graphs that don't mean anything but represent the first actual prototy
 
 <img width="576" height="480" alt="image" src="https://github.com/user-attachments/assets/f720ef0f-e5f4-40a4-8594-53e03861fa82" />
 
+but it's probably from this
+
+<img width="574" height="480" alt="image" src="https://github.com/user-attachments/assets/59a07b89-8916-411e-a11b-d15511d85190" />
+
+
 I have a progression problem strategy:
 
 * 2 GBRs with one km value and constant flux
