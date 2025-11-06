@@ -89,3 +89,4 @@ Undergraduate research can be challenging due to high course loads and frequent 
 * [https://github.com/ORNL-CEES/thermochimica THERMOCHIMICA] GitHub 
 * Energy from Thorium PDF archive: https://energyfromthorium.com/pdf/
 * MSR archive by Aslak: https://github.com/openmsr/msr-archive/
+* [https://www.scribd.com/document/61470210/Per-Table-Templates 3D periodic table] from Supplement to: Periodic Table Presentations and Inspirations by Mary E. Saecker, J. Chem. Educ. 86, pp. 1151 (2009).
