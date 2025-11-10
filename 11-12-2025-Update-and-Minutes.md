@@ -15,7 +15,7 @@ Now, it's definitely possible that there is some sort of manipulation I can do t
 
 **Review Paper**
 
-
+Read some new literature that may be worth citing from this year, helped me with some concepts but not too much with relations. Still no word from Andres
 
 ##
 
@@ -23,6 +23,9 @@ Now, it's definitely possible that there is some sort of manipulation I can do t
 
 Paper *done* done, still waiting on Clarno to approve and Shahbazi to fix like two things
 
+**VR1**
+
+Worked on this a bit for Soha for the first time in 5 weeks. It wasn't working previously because I messed it up but now the control rod varying heights works and the GUI also has a color code on it. There's also a function in there to SCRAM the reactor and to take all the rods out so that's fun
 
 ##
 
