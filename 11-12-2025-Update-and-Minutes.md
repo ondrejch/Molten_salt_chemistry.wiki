@@ -7,7 +7,9 @@ Weird numerical instability from the mass flux equation from ORNL-4069 as mentio
 <img width="567" height="480" alt="image" src="https://github.com/user-attachments/assets/43637dc7-5045-43b1-bad3-8de218689f9f" />
 <img width="567" height="480" alt="image" src="https://github.com/user-attachments/assets/4d134cf5-c930-4480-9264-e249abb7c53c" />
 
-Also found from the second graph that the explosion of the bessel function leads to a case where km=0 and thus it matches the data seen in "ctrl." Pretty interesting
+Also found from the second graph that the explosion of the bessel function leads to a case where km=0 and thus it matches the data seen in "ctrl." Pretty interesting.
+
+Now, it's definitely possible that there is some sort of manipulation I can do to the Bessel arguments, but I don't really feel like it. Especially when it seems that the Fick's law relation gives more or less the expected outcome from the mass transfer anyway
 
 ##
 
