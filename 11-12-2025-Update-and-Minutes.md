@@ -21,6 +21,7 @@ Now, it's definitely possible that there is some sort of manipulation I can do t
 
 **PHYSOR**
 
+Paper *done* done, still waiting on Clarno to approve and Shahbazi to fix like two things
 
 
 ##
