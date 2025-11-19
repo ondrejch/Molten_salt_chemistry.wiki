@@ -28,6 +28,22 @@ No news
 * 
 
 ## Mina Weekly Update
+* Spent majority of my time digesting Brayden's conference paper and his surrogate simulation code. I'm somewhat new to Github but I've also started to get familiar with it as well- the fruits of my labor were generating Brayden's surrogate map. 
+
+<img width="1609" height="799" alt="image" src="https://github.com/user-attachments/assets/5bb26be8-b860-41cd-ba35-14998b087539" />
+
+I think I understand all the players in balancing the redox potentials in the salt but will have to confirm some of my assumptions. I have a lot of notes I've taken but I think I will start compiling it online so there's digital trail and more obvious way to track my work. 
+
+Some papers that I spent a while reading that I might come back to:
+
+Dr. Chvala's work on LEU refueling for chemistry control
+https://www.sciencedirect.com/science/article/pii/S030645491730021X
+Corrosion mitigation with redox potential control in MSRS
+https://www.osti.gov/servlets/purl/1474461#:~:text=Structural%20material%20corrosion%20by%20molten,salt%20cooled/fueled%20reactor%20system.
+Electroneutrality of fission products (valence state and redox potentials)
+https://www.sciencedirect.com/science/article/pii/S0149197025001623#bib13
+More on the oxidative nature of fission (page 147)
+https://www.tandfonline.com/doi/epdf/10.13182/NT70-A28621?needAccess=true
 
 ### Help/Questions
 *
