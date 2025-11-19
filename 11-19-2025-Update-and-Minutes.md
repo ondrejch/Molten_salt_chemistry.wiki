@@ -48,6 +48,11 @@ https://www.sciencedirect.com/science/article/pii/S0149197025001623#bib13
 More on the oxidative nature of fission (page 147)
 https://www.tandfonline.com/doi/epdf/10.13182/NT70-A28621?needAccess=true
 
+**To-Do for Next Week**
+* Install and play around with FactSage
+* Find Brayden's work in Thermochimica and try to replicate
+* Continue to digest as many papers as I can
+
 ### Help/Questions
 *
 
