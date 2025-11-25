@@ -26,7 +26,7 @@ No news
 
 **PHYSOR**
 
-No news
+Journal effort: bit of a horror, seems that the hand calc actually doesn't agree with OpenMC. The reason that I thought it did was because the core region values match, but apparently the rest of the regions don't. That's pretty weird considering, so I've sent some emails asking for help. Not going to slam my head into this for much longer without help since there are certainly more pressing matters
 
 
 **VR1**
