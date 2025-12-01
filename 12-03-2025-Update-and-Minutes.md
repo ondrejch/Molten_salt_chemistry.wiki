@@ -24,7 +24,7 @@ I will be meeting with Dr. Shahbazi shortly after this to discuss some mass tran
 
 **Review Paper**
 
-Corrected some things but then realized that I actually understand much less than I thought I did
+Corrected some things but then realized that I actually understand much less than I thought I did so I set up a meeting w/ Dr. Shahbazi
 
 ##
 
