@@ -44,9 +44,11 @@ Turns out I REALLY should not have been just fudging some flux number to get an 
 He really didn't like that I did that even though he agreed that it isn't my main problem. 
 Going to wait to keep working on this so I don't get too distracted from the PhD
 
-### VR1
+### ME 388D
 
-Nothing to report
+Spent some time creating a diffusion discretization homework only to realize that the way Duderstadt and Hamilton do it is the opposite of how Kevin T. Clarno does it in the slides rendering what I made essentially useless. 
+I'm not 100% sure on what the difference is. 
+I'm sure they give the same results, but it might be some sort of finite element vs finite volume thing. 
 
 ##
 
