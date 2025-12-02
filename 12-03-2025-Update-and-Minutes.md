@@ -12,7 +12,7 @@ While very interesting, he did seem to be rambling about things that probably do
 I did learn some very important things, though:
 * mass transfer terms are non-linear because the interfacial area depends on concentration leading to a squared term
 * CRAM solve probably needs to be modified due to the nonlinearity, except maybe it doesn't if the nonlinearity is weak enough which it seems like aybe it is? 
-*NEAMS/MOOSE is NOT able to simply do all of this
+* NEAMS/MOOSE is NOT able to simply do all of this
 
 He linked his github for the code for me to examine how he's setting up his system. 
 
