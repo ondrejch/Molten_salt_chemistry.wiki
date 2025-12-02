@@ -16,6 +16,15 @@ I did learn some very important things, though:
 
 He linked his github for the code for me to examine how he's setting up his system. 
 
+### ORMATEX
+
+This is the code I mentioned just above. It does indeed seem to be attempting to do what I'm doing. 
+I spent a good while examining the source code and I've come to the conclusion that he's kind of doing it in the same way that I'm doing it but he's a way better programmer. 
+I haven't really gleaned anything from it to be honest, the conversation I had with him directly was far more helpful. 
+
+Once I finally traced where the mass transfer was being calculated, it ended up being done with no helpful documentation and all default parameters that were never specified. 
+This implies to me that not only are we doing the same thing but we are indeed at roughly the same stage. 
+
 ### Meeting with Shahbazi
 
 I will be meeting with Dr. Shahbazi shortly after this to discuss some mass transfer questions and follow-ups with what I learned from my ORNL meeting
