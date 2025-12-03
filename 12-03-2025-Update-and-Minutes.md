@@ -191,7 +191,7 @@ $$ n = \frac{1}{\xi} (\ln(E_0) - \ln(E_1)) $$
 
 [Add reducing agents to control fluorine potential] Reducing agents include Be, Zr, Li. They all act like UF<sub>3</sub> but are stronger.
 
-* Reviewing Brandon's paper
+* Reviewing Braydon's paper
 
 "From this relation, we find that for reactions where the same number of electrons are exchanged and concentrations are constant, potential will scale in parallel, preserving the difference in standard potentials of each species. This is why the proposed pairing methodology only compares potentials of half reactions with the same valence state."
 
@@ -226,6 +226,7 @@ So, if Q1 and Q2 are similar, then even if absolute potentials move, the differe
 
 ### Help/Questions
 *Why does delayed neutron release make criticality possible?
+> Ans: System can't be controlled by just prompt neutrons. Delayed neutrons are generated from fission products decaying. These can be controlled better. 
 
 *Why do H,O,S,P,Cl,I,N,C,Si have no surrogates?
 
