@@ -1,19 +1,19 @@
 ## Alex Weekly Update
 
-**PhD**
+### PhD
 
 
 ##
 
-**Review Paper**
+### Review Paper
 
 
 ##
 
-**PHYSOR**
+### PHYSOR
 
 
-**VR1**
+### VR1
 
 
 ##
