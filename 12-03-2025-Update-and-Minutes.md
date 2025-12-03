@@ -63,6 +63,9 @@ I'm sure they give the same results, but it might be some sort of finite element
 2. If a network doesn't exist and we want one, it looks like we'll need to set up the mapped network drive on a department server.
 3. If we only want local installs, then it seems that physical USB/dongly (FactSage HASP security key) must be plugged in to use
 
+*For now I have the standalone local install with what seems to be limited capability.
+
+
 **To-Do for Next Week**
 
 ### Help/Questions
