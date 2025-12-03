@@ -58,7 +58,7 @@ I'm sure they give the same results, but it might be some sort of finite element
 * 
 
 ## Mina Weekly Update
-* Tried updating FactSage but ran into some issues. I need to discuss which of the following options is the best:
+* Tried installing FactSage but ran into some issues. I need to discuss which of the following options is the best:
 1. If a network server already exists, then I need the drive letter for the network drive where FactSage resides 
 2. If a network doesn't exist and we want one, it looks like we'll need to set up the mapped network drive on a department server.
 3. If we only want local installs, then it seems that physical USB/dongly (FactSage HASP security key) must be plugged in to use
