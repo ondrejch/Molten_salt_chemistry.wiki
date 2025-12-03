@@ -62,8 +62,17 @@ I'm sure they give the same results, but it might be some sort of finite element
 1. If a network server already exists, then I need the drive letter for the network drive where FactSage resides 
 2. If a network doesn't exist and we want one, it looks like we'll need to set up the mapped network drive on a department server.
 3. If we only want local installs, then it seems that physical USB/dongly (FactSage HASP security key) must be plugged in to use
-
 *For now I have the standalone local install with what seems to be limited capability.
+
+_Summary of what I've learned so far_
+[U-235 Sourdough Cycle] Process of continuously adding fresh fuel salt in a way analogous to maintaining sourdough. The in core fuel salt volume will increase until it eventually doubles, which can theoretically be used to start another core.
+[In core fuel salt] Salt (chloride or fluoride salts) that have nuclear fuel dissolved in them that are actually in the part of the reactor where the fission is occurring.
+[Criticality] When a nuclear chain reaction is self sustaining because the fission produces more than 1 neutron on average that goes on to strike another nucleus.
+> Sub-critical: Less than 1 neutron produced
+> Super-critical: More than 1 neutron produced
+
+* U-235 produces 2-3 neutrons on average
+
 
 
 **To-Do for Next Week**
