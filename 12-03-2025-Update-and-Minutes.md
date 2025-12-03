@@ -70,6 +70,24 @@ I'm sure they give the same results, but it might be some sort of finite element
 
 [In core fuel salt] Salt (chloride or fluoride salts) that have nuclear fuel dissolved in them that are actually in the part of the reactor where the fission is occurring. Fission only occurs in core because it's engineered to have high neutron flux while everything outside of the core is designed to kill (absorb) neutrons. 
 
+$$
+U^{+4}F_4^{-4}, Th^{+4}F_4^{-4}, PuF_4
+$$
+
+[Coolant salt] A good example is FLiBe. Used as a coolant over water for its ability to remain liquid at high temperature and low pressure. It also has a large heat capacity, low vapor pressure, and can dissolve fissile material directly.
+
+$$
+\mathrm{UF_4  \rightarrow U^{4+} + 4F^-}
+$$
+
+$$ 
+F^{-}Li^{+} ,  Be^{+2}F_2^{-2} 
+$$
+
+[Multivalency] Uranium is multivalent and has multiple oxidation states. However, only UF4 and UF6 are stable. 
+
+[Transuranic] Elements with an atomic number greater than 92. These are mostly synthetic except for Plutonium and Neptunium and are radioactively stable so they decay into other elements. 
+
 [Criticality] When a nuclear chain reaction is self sustaining because the fission produces more than 1 neutron on average that goes on to strike another nucleus.
 
 > Sub-critical: Less than 1 neutron produced
@@ -134,11 +152,41 @@ $$
 
 [Void Coefficient] Measure of how much the reactivity of a nuclear reactor changes as voids (typically steam bubbles) form in the reactor moderator/coolant (liquid). 
 
-> As coolant (may be molten salt) boils, voids form. 
-
 > Negative void coefficient: Reactivity &darr; when void &uarr;
 
-> Positive void coefficient: Reactivity &uarr; when void &uarr;
+> Positive void coefficient: Reactivity &uarr; when void &uarr; . For example, if the coolant acts as a neutron absorber, then increasing the void would increase reactivity. [source3](https://en.wikipedia.org/wiki/Void_coefficient)
+
+[Fluorine potential] The redox potential of molten fluorine salts. Controlling this parameter is key to limiting corrosion!
+
+> High: More UF4, which wants to oxidize Cr. 
+
+> Low: More UF3, which wants to reduce Cr.
+
+[Reactive steps of fluorine potential control]
+
+1. UF_4 salt forms 
+
+> In this step, F is reduced to F-, which is extremely stable and inert. F- will not get oxidized.
+
+2. UF<sub>4</sub> + e<sup>-</sup> ⇌ UF<sub>3</sub> + F<sup>-</sup>
+
+> UF_4 oxidizes Cr and takes the electron since it is energetically favorable
+
+> Then U undergoes a change in oxidation state from U<sup>4+</sup> to U<sup>3+</sup>
+
+> Now, the U<sup>3+</sup> only needs 3 F<sup>-</sup> to stabilize, kicking out one F-
+
+3. Cr -> Cr<sup>2+</sup. + 2e<sup>-</sup>
+
+> Without the metallic valence electron, the cationic Cr detaches from the metal lattice and enters solution
+
+4. Cr<sup>2+</sup> + 2F<sup>-</sup> ⇌ CrF<sub>2</sub> and Cr<sup>3+</sup> + 3F<sup>-</sup> ⇌ CrF<sub>3</sub>
+
+> The salt is full of F<sup>-</sup> ions, so the Cr cation immediately forms an ionic compound 
+
+> Even worse, the salt becomes _more oxidizing_ because CrF_2 and CrF_4 shift redox equilibrium, making Cr easier to dissolve
+
+>> Because fluorine ions are consumed by the Cr<sup>2+</sup>/Cr<sup>3+</sup>, reaction 2 is shifted towards the right (according to Le Chatliers) to try and make more F<sup>-</sup>. To do so, it needs more electrons, which it will get from the metal via increased oxidation of Cr. 
 
 **To-Do for Next Week**
 
