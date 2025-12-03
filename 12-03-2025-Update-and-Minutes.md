@@ -65,6 +65,9 @@ I'm sure they give the same results, but it might be some sort of finite element
 
 > For now I have the standalone local install with what seems to be limited capability.
 
+*I think thermochimica is setup with Ubuntu so I can write and compile Fortran driver files.
+
+
 * Summary of what I've learned so far
 
 [U-235 Sourdough Cycle] Process of continuously adding fresh fuel salt in a way analogous to maintaining sourdough. The in core fuel salt volume (fissile mass) will increase until it eventually doubles, which can theoretically be used to start another core. This means you can avoid enrichment, fuel fabrication, and handling of solid fuel/waste streams.
