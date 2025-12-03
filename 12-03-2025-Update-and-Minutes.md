@@ -65,7 +65,8 @@ I'm sure they give the same results, but it might be some sort of finite element
 
 > For now I have the standalone local install with what seems to be limited capability.
 
-*I think thermochimica is setup with Ubuntu so I can write and compile Fortran driver files.
+*I think thermochimica is setup with Ubuntu so I can write and compile Fortran driver files. Demo worked!
+<img width="778" height="967" alt="image" src="https://github.com/user-attachments/assets/855a5d16-c8f9-4e8a-8b0e-0f2899c4f53b" />
 
 
 * Summary of what I've learned so far
