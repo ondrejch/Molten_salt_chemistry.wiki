@@ -238,6 +238,7 @@ So, if Q1 and Q2 are similar, then even if absolute potentials move, the differe
 * Why is fission oxidative?   
   * (I am just writing down exactly what he says and I don't fully understand it but maybe you will) "So it IS oxidative? It doesn't depend?" "Well it does depend in a way. The point is that uranium is tetravalent in most fuels, so if you have UO2 or UF4 then uranium has a valency of 4. Then when it fissions the uranium is gone and you have a 4+ valency (?). This 4+ should get picked up by some electrons to be reduced so you end up with eg 2 oxygens with 2- or 4 fluorines with 1- and you have lost your +4. The average valency of fission products is something like +3 if you just sum up all the fission product spectrum. This is explained in [some 1974 chemistry paper](https://www.sciencedirect.com/science/article/pii/002231157490124X). I'll find it. Basically if you have four valent fuel then per fission if you generate like 3.5 valencies per fission then that makes it oxidative. If you have a trivalent fuel though, like UCl3, then you're actually gaining valencies per fission and that makes it reductive." 
 
+* FactSage is NOT export controlled
 
 ## New Action Items 
 * 
