@@ -1,3 +1,21 @@
+## Fall 2025
+* [[12/10/2025 Update and Minutes]]
+* [[12/03/2025 Update and Minutes]]
+* [[11/26/2025 Update and Minutes]]
+* [[11/19/2025 Update and Minutes]]
+* [[11/12/2025 Update and Minutes]]
+* [[11/05/2025 Update and Minutes]]
+* [[10/29/2025 Update and Minutes]]
+* [[10/22/2025 Update and Minutes]]
+* [[10/15/2025 Update and Minutes]]
+* [[10/08/2025 Update and Minutes]]
+* [[10/01/2025 Update and Minutes]]
+* [[09/24/2025 Update and Minutes]]
+* [[09/17/2025 Update and Minutes]]
+* [[09/10/2025 Update and Minutes]]
+* [[09/03/2025 Update and Minutes]]
+* [[08/27/2025 Update and Minutes]]
+
 ## Summer 2025 
 * [[08/20/2025 Update and Minutes]]
 * [[08/13/2025 Update and Minutes]]
