@@ -4,6 +4,10 @@
 
 Spent time mainly working on cleaning up my code to make it more usable for its real purpose. Restructure and stuff like that, AKA the fun part
 
+Plan to meet with Dr. Gurecky about how I should proceed with my code development
+
+Hired another undergrad, though I don't think she is relevant to this meeting at all 
+
 **Meeting with Shahbazi**
 
 Seems pretty skeptical of the entire project despite kind of knowing what it was previously. He seems convinced that I should just be using OpenMC for everything and not worrying so much about the mass transfer processes. I think I convinced him that it's not all a waste of time but I honestly can't tell. We will probably talk more
@@ -39,6 +43,8 @@ Nothing to report
 
 ## Mina Weekly Update
 
+* (Filling this out on Mina's behalf) Finals
+* Received FactSage USB, plan to work on it after finals
 
 **To-Do for Next Week**
 
@@ -46,8 +52,6 @@ Nothing to report
 *
 
 ## Meeting Minutes
-
-* 
 
 
 
