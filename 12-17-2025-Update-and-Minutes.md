@@ -35,7 +35,7 @@ WHAT I FOUND:
 
 **OPENMC FLUX**
 
-I typed up something to cover getting flux from openmc. I will link it.
+I typed up something to cover [getting flux from openmc](https://github.com/ondrejch/Molten_salt_chemistry/wiki/OpenMC-Flux-%28IndependentOperator%29). I will link it.
 
 Anyway, it works. The loop works now (except for some minor Xe-135m disagreement) and it's a miracle. I saved my checkpoints as well to show how I made sure it works. Journal progress will now begin
 
