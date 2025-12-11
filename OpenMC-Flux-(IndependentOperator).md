@@ -1,5 +1,3 @@
-## Flux in OpenMC
-
 OpenMC has two different ways of running depletion: transport-dependent and transport-independent. 
 If you use the latter, it allows you to bypass the portion of the algorithm with the longest runtime. 
 You will, however, need to provide cross-sections and fluxes manually. 
