@@ -15,6 +15,30 @@ Decided that I should wait til I talk to Mina and Dr. Gurecky to continue going 
 
 The only way to make sure that I'm pulling the flux correctly is to make a new sim where I deplete a single region of Xe135 and plot it. So I'm going to do that.
 
+This is just miserable. I cannot get Docker to cooperate no matter what. It absolutely refuses to build the C API when i compile it from source and I cannot figure out why. I also have to make sure I install the right version bc newer openmc versions have changes to some of the functions used in my code. To do this I ran
+
+git checkout e23760b0264c66fb7bb373aa0596801e5209d920 (final commit unit 0.15.2)
+
+After doing that, I somehow got it to work on Docker. It shows this error every time I run a python file
+
+assertion failed [rem_idx != -1]: Unable to find existing allocation for shared memory segment to unmap
+(VMAllocationTracker.cpp:745 remove_shared_mem)
+ Trace/breakpoint trap
+
+But I've decided that I don't care because it doesn't prevent me from using it.
+
+WHAT I FOUND:
+
+* If you're gonna use atom density, you need to multiply your flow rates by V_out/V_in.
+* If you're gonna hand solve, you need to just get rid of all fissile material other than ones you know about. This is crucial because Shahbazi was reading an input that had a billion other isotopes (Pu239, U233, U238, etc) and that was messing things up real bad
+* Xe135m HAS A FISSION YIELD and it DOES MATTER
+
+**OPENMC FLUX**
+
+I typed up something to cover getting flux from openmc. I will link it.
+
+Anyway, it works. The loop works now (except for some minor Xe-135m disagreement) and it's a miracle. I saved my checkpoints as well to show how I made sure it works. Journal progress will now begin
+
 ##
 
 ### VR1
