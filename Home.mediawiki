@@ -39,6 +39,7 @@ Undergraduate research can be challenging due to high course loads and frequent 
 ====Sanity Checks====
 *[[Redox Run, Flibe + UF4 with Hypo and Hyper Stochiometric F content]]
 *[[Thermochimica Python scripts for FLiBe-U and FLiBe-U + structural steel systems]]
+*[[OpenMC Flux (IndependentOperator)]]
 
 ====Simulation Surrogacy Method Development====
 * [[Initial Thoughts]]
