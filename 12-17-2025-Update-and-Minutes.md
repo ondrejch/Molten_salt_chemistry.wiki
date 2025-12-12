@@ -29,7 +29,7 @@ But I've decided that I don't care because it doesn't prevent me from using it.
 
 WHAT I FOUND:
 
-* If you're gonna use atom density, you need to multiply your flow rates by V_out/V_in.
+* If you're gonna use atom density, you need to multiply your entire bateman equation by V_out/V_in. This ends up giving you a system where only the external feed has the V_out/V_in correction factor. So if you're going from A -> B then in volume B you'd have that rate multiplied by V_B/V_A. This is because the equation only really works in units of atoms so you need a workaround. 
 * If you're gonna hand solve, you need to just get rid of all fissile material other than ones you know about. This is crucial because Shahbazi was reading an input that had a billion other isotopes (Pu239, U233, U238, etc) and that was messing things up real bad
 * Xe135m HAS A FISSION YIELD and it DOES MATTER
 
