@@ -22,6 +22,11 @@ git checkout e23760b0264c66fb7bb373aa0596801e5209d920 (final commit unit 0.15.2)
 also 
 cmake .. -DBUILD_PYTHON_API=ON (unsure if this does anything special)
 
+**EDIT**
+SO IT TURNS OUT that if you want to use the command "docker rm" because docker refuses to let you remove unused images, you better make sure that your target has a tag. If you try to, say, "docker rm openmc/openmc" to remove a giant unused image called "openmc/openmc" with no tag on it, you may be pleasantly surprised to find out that DOCKER DEFAULTS TO GIVING EVERY IMAGE THE "LATEST" TAG OR OTHERWISE JUST TARGETS THE ONE WITH A TAG. 
+This means that I was able to seamlessly delete the image I spent a week trying to get working and have to redo the whole process. 
+And, of course, the process is not being repeated as easily as planned. What a wonderful Friday
+
 After doing that, I somehow got it to work on Docker. It shows this error every time I run a python file
 
 assertion failed [rem_idx != -1]: Unable to find existing allocation for shared memory segment to unmap
