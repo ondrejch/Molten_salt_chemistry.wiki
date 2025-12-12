@@ -19,8 +19,13 @@ This is just miserable. I cannot get Docker to cooperate no matter what. It abso
 
 git checkout e23760b0264c66fb7bb373aa0596801e5209d920 (final commit unit 0.15.2)
 
-also 
-cmake .. -DBUILD_PYTHON_API=ON (unsure if this does anything special)
+also after cmake .. make -j make install
+then you need to go 
+
+cd ..
+python -m pip install .
+
+then you should be good
 
 **EDIT**
 
