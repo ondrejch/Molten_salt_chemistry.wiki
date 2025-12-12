@@ -16,11 +16,13 @@ Lastly, you have to divide it by the volume of the cell of interest to get it in
 So it'd look something like flux (n/cm2/s) = source_rate * microXS_flux / volume 
 
 If you instead want to provide a power, it becomes pretty miserable pretty fast. 
-The best way to deal with it is to compile OpenMC from source and edit the source code. 
-The exact way to do this is to go to the python source code and find the file openmc/deplete/openmc_operator.py. 
+The best way that I found to deal with it is to compile OpenMC from source and edit the source code. 
+Then, go to the python source code and find the file openmc/deplete/openmc_operator.py. 
 CTRL+F "*=" to find where the code multiplies by the source rate normalization factor to get the source in units that aren't insane. 
 Then just have the code print out "self._normalization_helper.factor(source_rate)". 
+Don't forget to also cd to the build directory and type "make -j" followed by "make install" for your changes to go into effect. 
 The float it prints out also needs to be multiplied by your microXS flux and divided by the cell volume. 
 
 If you want, after you do this second method, you can just restructure the whole code to work in terms of source-rate and input whatever was printed out as the source rate so you don't forget. 
-That works too.
+If I find a better way to do this at some point in the future, I'll come fix this document. 
+However, if this sentence is still here, it means that I am still having to edit source code to get flux. 
