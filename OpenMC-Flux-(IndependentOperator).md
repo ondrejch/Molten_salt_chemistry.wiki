@@ -11,8 +11,9 @@ There are two ways to deal with it.
 If you want to run the simulation in "source-rate" normalization mode, that's by far the easiest way. 
 You just need to pass "normalization_mode='source-rate'" to your IndependentOperator and then pass a list of source rates to your integrator class in the form of "source_rates=sr_list". 
 This is a list of sources rates for every time step.
-Once you've done this, you just need to multiply the source rate in source_rates list by the flux you provided from microXS. 
+Once you've done this, you just need to multiply whatever source rate you've chosen for the source_rates list by the flux you provided from microXS. 
 Lastly, you have to divide it by the volume of the cell of interest to get it in the right units. 
+So it'd look something like flux (n/cm2/s) = source_rate * microXS_flux / volume 
 
 If you instead want to provide a power, it becomes pretty miserable pretty fast. 
 The best way to deal with it is to compile OpenMC from source and edit the source code. 
