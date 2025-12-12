@@ -19,6 +19,9 @@ This is just miserable. I cannot get Docker to cooperate no matter what. It abso
 
 git checkout e23760b0264c66fb7bb373aa0596801e5209d920 (final commit unit 0.15.2)
 
+also 
+cmake .. -DBUILD_PYTHON_API=ON (unsure if this does anything special)
+
 After doing that, I somehow got it to work on Docker. It shows this error every time I run a python file
 
 assertion failed [rem_idx != -1]: Unable to find existing allocation for shared memory segment to unmap
