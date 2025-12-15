@@ -2,7 +2,7 @@
 
 ### PhD
 
-Met with Dr. Gurecky, Dr. Clarno, and Dr. Chvala. The minutes are here
+Met with Dr. Gurecky, Dr. Clarno, and Dr. Chvala. The minutes are [here](https://github.com/ondrejch/Molten_salt_chemistry/wiki/Meeting-with-Dr.-Gurecky-ORNL-12-15)
 
 ##
 
