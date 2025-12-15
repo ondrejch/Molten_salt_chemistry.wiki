@@ -2,7 +2,7 @@
 
 ### PhD
 
-Decided that I should wait til I talk to Mina and Dr. Gurecky to continue going hard on my own code. So, for now, that means I should be working on publications
+Met with Dr. Gurecky, Dr. Clarno, and Dr. Chvala. The minutes are here
 
 ##
 
