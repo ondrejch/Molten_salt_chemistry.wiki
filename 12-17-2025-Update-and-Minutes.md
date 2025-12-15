@@ -55,11 +55,6 @@ Anyway, it works. The loop works now (except for some minor Xe-135m disagreement
 
 ##
 
-### VR1
-
-
-##
-
 ### Help/Questions 
 * 
 
