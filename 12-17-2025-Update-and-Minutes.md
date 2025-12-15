@@ -8,6 +8,7 @@ Met with Dr. Gurecky, Dr. Clarno, and Dr. Chvala. The minutes are [here](https:/
 
 ### Review Paper
 
+Began rereading and editing grammar and such. It's more miserable than writing by about 50x, so I'm not enjoying it. Allegedly Andres will be fulfilling his part on 12/16, so then it will be "done"
 
 ##
 
