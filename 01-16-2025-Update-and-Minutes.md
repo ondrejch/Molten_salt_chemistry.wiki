@@ -1,3 +1,7 @@
+## Meeting time changed to Friday mornings
+
+##
+
 ## Alex Weekly Update
 
 ### PhD
