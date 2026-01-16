@@ -43,8 +43,16 @@ This needs to have the capability for flux tallying at a beamport for the maymes
 
 ## Meeting Minutes
 
-* 
+### Alex
 
+* actually seems like maybe i don't care about factsage for the most part because it's not so simple to get henry's data from them. i may as well just use semi-empirical stuff because it's sort of scope-creepy to try and get involved
+* learned about chemical potential: it's essentially a combination of like the valence properties and tendencies to form bonds that then are used to calculate gibb's free energy when you then use to determine reaction rate
+
+
+### Mina
+
+* what should she be doing? shahbazi thinks not phase diagrams of FlIBe-UF4 because it's pretty hard, but chvala would like them regardless because they'd be useful to him
+* project ideas for future -> radioisotope production, behavior, and separation for MSRs
 
 
 ## New Action Items 
