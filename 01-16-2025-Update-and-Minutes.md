@@ -34,12 +34,12 @@ This needs to have the capability for flux tallying at a beamport for the maymes
 * 
 
 ## Mina Weekly Update
-
-
-**To-Do for Next Week**
+-Working on the phase diagram example Chvala suggested with pycalphad and thermochimica. 
+-Running into some errors even with thermochimica- I think something might be off with my database file but I'm not sure what.
 
 ### Help/Questions
-*
+*Is there a good way to make a tdb to use in pycalphad from scratch? Or is it appropriate to use MSTDB and modify it so that it works? Right now I've attempted to use MSTDB but I'm running into parsing errors.
+
 
 ## Meeting Minutes
 
