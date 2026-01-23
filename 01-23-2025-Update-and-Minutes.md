@@ -35,10 +35,7 @@ Reviewer comments are back and we received what can only be described as hate ma
 
 ## Meeting Minutes
 
-* 
+* Mina: talked a lot about grad school
+* Alex: talked about PHYSOR paper -> I'm pretty sure I know what to do but I am doing a bad job at explaining it so I've been tasked to make a slide and present on that on Tuesday to explain what I'm doing
 
-
-
-## New Action Items 
-* 
 
