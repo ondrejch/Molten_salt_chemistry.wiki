@@ -21,6 +21,15 @@ Refactored the code to match MSRE values. Looks very different from what we had 
 * 
 
 ## Mina Weekly Update
+Making a 2-component phase diagram on FactSage:
+1. Decline both popups on Phase Diagram module.
+2. If the MSTDB database is not already an option on the database selection page, it can be added via the "Import" option. Select the .sln file and add it (it will automatically add the compounds file coupled with it). 
+3. Now that the MSTDB database (shorthand: MSF4) is added, select it before proceeding.
+
+
+<img width="1233" height="955" alt="image" src="https://github.com/user-attachments/assets/f09ef5e5-6291-4cdd-8520-7b3ddaaba813" />
+<img width="934" height="583" alt="image" src="https://github.com/user-attachments/assets/e4b2c7da-061d-49da-af2a-da8d88f8365b" />
+
 
 
 **To-Do for Next Week**
