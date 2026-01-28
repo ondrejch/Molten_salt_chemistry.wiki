@@ -25,6 +25,10 @@ Making a 2-component phase diagram on FactSage:
 1. Decline both popups on Phase Diagram module.
 2. If the MSTDB database is not already an option on the database selection page, it can be added via the "Import" option. Select the .sln file and add it (it will automatically add the compounds file coupled with it). 
 3. Now that the MSTDB database (shorthand: MSF4) is added, select it before proceeding.
+4. In the solution phases box, you can select the box under "+" to indicate immiscible (you get full phase diagram).
+5. You can adjust the axes under "Variables" to standard T vs. X
+
+
 
 
 <img width="1233" height="955" alt="image" src="https://github.com/user-attachments/assets/f09ef5e5-6291-4cdd-8520-7b3ddaaba813" />
