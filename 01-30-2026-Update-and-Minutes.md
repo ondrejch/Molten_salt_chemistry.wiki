@@ -1,7 +1,8 @@
 ## Alex Weekly Update
 
-### PhD
+### Copenhagen
 
+Began to make requested substitutions into the PHYSOR loop code. Should be done with what was requested I think?
 
 ##
 
@@ -15,10 +16,12 @@ Shahbazi is reading it over before we hunt and submit
 
 Refactored the code to match MSRE values. Looks very different from what we had before actually but the behavior is the exact same. So, actually, this has strengthened the argument, if you think about it. Wahoo
 
+Continued to address the comments both in the paper and in the overleaf, almost done now. 
+
 ##
 
 ### Help/Questions 
-* 
+* How should we be calculating the epsilon? And also want to double check the MSRE volumes for each region
 
 ## Mina Weekly Update
 Making a 2-component phase diagram on FactSage:
