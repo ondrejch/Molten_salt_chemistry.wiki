@@ -31,7 +31,7 @@ Making a 2-component phase diagram on FactSage:
 
 
 
-<img width="1233" height="955" alt="image" src="https://github.com/user-attachments/assets/f09ef5e5-6291-4cdd-8520-7b3ddaaba813" />
+<img width="600" height="450" alt="image" src="https://github.com/user-attachments/assets/f09ef5e5-6291-4cdd-8520-7b3ddaaba813" />
 <img width="934" height="583" alt="image" src="https://github.com/user-attachments/assets/e4b2c7da-061d-49da-af2a-da8d88f8365b" />
 
 
