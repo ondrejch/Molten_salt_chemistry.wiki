@@ -28,11 +28,13 @@ Making a 2-component phase diagram on FactSage:
 4. In the solution phases box, you can select the box under "+" to indicate immiscible (you get full phase diagram).
 5. You can adjust the axes under "Variables" to standard T vs. X
 
-
-
-
 <img width="600" height="450" alt="image" src="https://github.com/user-attachments/assets/f09ef5e5-6291-4cdd-8520-7b3ddaaba813" />
 <img width="600" height="250" alt="image" src="https://github.com/user-attachments/assets/e4b2c7da-061d-49da-af2a-da8d88f8365b" />
+
+Interpreting equilibrium calculation results for a sample system with 1 mol each of LiF, BeF2, UF4, and Xe.
+-Mole balances worked for 800, 900, and 1000 C
+<img width="844" height="315" alt="image" src="https://github.com/user-attachments/assets/f4f9d62b-de8a-4125-ac7b-45a99ea6cb44" />
+
 
 
 
