@@ -23,6 +23,7 @@
 * 
 
 ## Mina Weekly Update
+* Started studying Compere paper
 * Attempting to learn Thermochimica by modeling a sample system of 1 mol each of LiF, BeF2, and UF4 at 1000 K and 1 atm. 
 * Trying to figure out how to properly save outputs as .JSON
 <img width="515" height="994" alt="image" src="https://github.com/user-attachments/assets/d4e57ea6-803f-48ad-a720-af59086e25fa" />
