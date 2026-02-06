@@ -7,15 +7,21 @@
 
 ### Review Paper
 
+Dr. Chvala has read and (I think) Dr. Shahbazi are is reading this and it should be cleared to look for a home soon
 
 ##
 
 ### PHYSOR
 
+Spent all my time on this and TA duties. We are seeing some unexpected behavior between the two loops now that we are trying to adjust their power. The total power of the system divided by our geometry normalization factor gives us ~552W which will cause the simulations to give the same answer. However, if you normalize that power by the core volume in the multiregion loop, you get ~1620W. If this power is used anywhere, it will cause disagreement in the two models. 
+
+I have a theory why this might be. The one-region model is the original model and is probably the model in which the micros were generated. That's probably the biggest reason. Maybe also has to do with those fluxes from lorenzo. Not quite sure but yeah that's my buess
+
 ##
 
 ### VR1
 
+Began formulating an outline for the Czech course lecture
 
 ##
 
