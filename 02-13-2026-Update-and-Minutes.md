@@ -34,6 +34,10 @@ The actual writing should be pretty much complete and I should be able to run th
 * What energy group am I meant to give the microxs generator?
 
 ## Mina Weekly Update
+-Very sick this week so not much progress.
+-Focused on digesting more of Compere and Engel papers to understand the physical stripping mechanisms of Xe.
+-This paper has been a major source of understanding the some of the theoretical modeling.
+https://www.sciencedirect.com/science/article/pii/S0306454924001889#e0025
 
 
 **To-Do for Next Week**
