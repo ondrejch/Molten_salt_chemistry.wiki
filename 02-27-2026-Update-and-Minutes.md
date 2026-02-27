@@ -28,7 +28,8 @@ Dealt with a lot of travel stuff for this and physor this week
 * 
 
 ## Mina Weekly Update
-
+-Continued to refine masters project idea
+-Currently doing a literature search for mass transfer and flow characterization of a perforated toroidal manifold
 
 **To-Do for Next Week**
 
