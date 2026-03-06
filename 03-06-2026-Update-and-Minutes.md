@@ -28,7 +28,8 @@ Will be working on this today (03/06) as it has been refactored and I also need 
 * 
 
 ## Mina Weekly Update
--Started literature review for gas sparging 
+-Started literature review for gas sparging. Review 2026 Evans paper for everything but the physics of gas sparging. 
+
 
 **To-Do for Next Week**
 
