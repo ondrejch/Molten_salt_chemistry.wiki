@@ -28,7 +28,7 @@ Will be working on this today (03/06) as it has been refactored and I also need 
 * 
 
 ## Mina Weekly Update
-
+-Started literature review for gas sparging 
 
 **To-Do for Next Week**
 
