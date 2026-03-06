@@ -4,6 +4,8 @@
 
 Read some new papers, worked on the functionality of the depletion part of the code
 
+Lots and lots of TA stuff lately..
+
 ##
 
 ### Review Paper
