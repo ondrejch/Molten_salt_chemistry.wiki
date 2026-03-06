@@ -2,11 +2,13 @@
 
 ### PhD
 
+Read some new papers, worked on the functionality of the depletion part of the code
 
 ##
 
 ### Review Paper
 
+Made some edits, read new papers, plan to include a new section (ish). The hunt for a journal has begun
 
 ##
 
@@ -16,6 +18,7 @@
 
 ### VR1
 
+Will be working on this today (03/06) as it has been refactored and I also need to refamiliarize myself with it so I can be confident in teaching it
 
 ##
 
