@@ -2,7 +2,14 @@
 
 ### PhD
 
-May potentially make a push to propose in about a month. This could be tough considering I don't have my committee formed. I have to find time to talk to Dr. Gurecky and see if he will do it. As long as doing a very small extension on what I did for my master's qualifies as an early set of results, then I actually do think that I have everything I need
+May potentially make a push to propose in about a month. This could be tough considering I don't have my committee formed. I have to find time to talk to Dr. Gurecky and see if he will do it. As long as doing a very small extension on what I did for my master's qualifies as an early set of results, then I actually do think that I have everything I need. What I was told I need
+
+* Intro and background
+* Literature review
+* Preliminary results**
+* Steps to future plans
+  * How will this be novel?
+
 
 ##
 
