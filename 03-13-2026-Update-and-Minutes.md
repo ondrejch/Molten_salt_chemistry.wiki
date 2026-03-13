@@ -16,7 +16,7 @@ May potentially make a push to propose in about a month. This could be tough con
 ### Review Paper
 
 Likely going to submit to NST OpenResearch at the advice of Dr. Clarno. Few requirements listed [here](https://nstopenresearch.org/for-authors/article-guidelines/preparing-a-review#main-sections).
-The most important one is that it says no new data can be proided, and that the sections must simply be: intro, review of lit, conclusions. Unsure of if this means that my section on early modeling chronology is irrelevant. 
+The most important one is that it says no new data can be provided, and that the sections must simply be: intro, review of lit, conclusions. Unsure of if this means that my section on early modeling chronology is irrelevant. 
 Required components of a review:
 
 * Abstract
