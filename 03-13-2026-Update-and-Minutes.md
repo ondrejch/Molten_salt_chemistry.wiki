@@ -6,7 +6,7 @@ May potentially make a push to propose in about a month. This could be tough con
 
 * Intro and background
 * Literature review
-* Preliminary results**
+* Preliminary results** (dr chvala doesn't care about this)
 * Steps to future plans
   * How will this be novel?
 
