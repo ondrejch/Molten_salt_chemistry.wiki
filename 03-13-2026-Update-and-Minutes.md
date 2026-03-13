@@ -6,10 +6,9 @@ May potentially make a push to propose in about a month. This could be tough con
 
 * Intro and background
 * Literature review
-* Preliminary results** (dr chvala doesn't care about this)
+* Preliminary results** 
 * Steps to future plans
   * How will this be novel?
-
 
 ##
 
@@ -54,7 +53,8 @@ Code refactor seems fine, though I will say that the gui.py file doesn't work. W
 
 ## Meeting Minutes
 
-* 
+* Consensus seems to be that probably Alex can do his proposal sometime relatively soon, but the necessity of of results is not clear. Dr. Chvala seems to not think any are really necessary or at least that what has been done so far is sufficient. Remains to be seen if this is doable before the Maymester. It would be doable in the summer it's just harder to get people in the same place during the summer
+* As far as the review paper goes, it really needs to be edited down and de-fluffed. That shouldn't be too bad. Some of the sections need to get either removed or dissected and placed into other locations. We are going to go with NSTOR after all which has a word template but not a latex one... it'll be fine. Hoping to be over with by the end of spring break
 
 
 
