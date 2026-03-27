@@ -26,8 +26,6 @@ Secured housing
 ### Help/Questions 
 * 
 
-## Mina Weekly Update
-
 
 **To-Do for Next Week**
 
