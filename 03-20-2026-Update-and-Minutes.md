@@ -23,8 +23,6 @@ Is it true that einstein-stokes diffusion is only valid for low Reynolds number?
 ### Help/Questions 
 * 
 
-## Mina Weekly Update
-
 
 **To-Do for Next Week**
 
