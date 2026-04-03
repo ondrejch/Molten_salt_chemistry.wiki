@@ -2,7 +2,7 @@
 
 ### PhD
 
-Worked on formulation of the problem from an inverse problem perspective after taking my class. Wrote it up a bit (here)[https://www.overleaf.com/read/mhqkkkmjzdnm#e1cb72]. Not sure exactly how to do it but at least I'm thinking about it, I guess. Starting to understand what Gurecky meant about the Galerkin method and time stepping algorithms. We are getting somewhere
+Worked on formulation of the problem from an inverse problem perspective after taking my class. Wrote it up a bit [here](https://www.overleaf.com/read/mhqkkkmjzdnm#e1cb72). Not sure exactly how to do it but at least I'm thinking about it, I guess. Starting to understand what Gurecky meant about the Galerkin method and time stepping algorithms. We are getting somewhere
 
 ##
 
