@@ -41,3 +41,8 @@ Began thinking about my lecture, I have also been doing the pre-departure stuff 
 ## New Action Items 
 * 
 
+# Ondrej
+## MSR offgas slides I found
+
+* https://gain.inl.gov/content/uploads/4/2024/05/05-On-line-Monitoring-for-MSR-Off-Gas-Treatment-Elemental-Approaches-Mofs-for-Xe-Capture.pdf
+* https://nucleus.iaea.org/sites/connect/SFMpublic/WS_on_MSR_Chemistry_2023/Presentations/Day%203/6.4%20Joanna%20McFarlane-MSR%20Off-Gas%20and%20New%20Paradigm%20for%20Fuel%20Processing.pdf
