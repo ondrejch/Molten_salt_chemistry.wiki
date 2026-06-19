@@ -1,3 +1,18 @@
+## Spring 2026 Weekly Meetings
+* [[04/10/2026 Update and Minutes]]
+* [[04/03/2026 Update and Minutes]]
+* [[03/27/2026 Update and Minutes]]
+* [[03/20/2026 Update and Minutes]]
+* [[03/13/2026 Update and Minutes]]
+* [[03/06/2026 Update and Minutes]]
+* [[02/27/2026 Update and Minutes]]
+* [[02/20/2026 Update and Minutes]]
+* [[02/13/2026 Update and Minutes]]
+* [[02/06/2026 Update and Minutes]]
+* [[01/30/2026 Update and Minutes]]
+* [[01/23/2026 Update and Minutes]]
+* [[01/16/2026 Update and Minutes]]
+
 ## Winter 2025
 * [[01/07/2026 Update and Minutes]]
 * [[12/17/2025 Update and Minutes]]
