@@ -1,6 +1,7 @@
 =Welcome to the Molten_salt_chemistry wiki!=
 
 ==Summer 2026 Weekly Updates==
+* [[06 26 2026 Update and Minutes]]
 * [[06 19 2026 Update and Minutes]]
 * [[Weekly Update Template]]
 
