@@ -43,7 +43,10 @@ It has been a while. I will try to make sure I write down all of the things that
 
 ##
 
-### Help/Questions 
-* 
+### Plans for Next Week
+* I'm in a pretty good spot on the proposal in that I've mostly written what I can. I'll continue to add stuff a little 
+* I am going to try to use ORMATEX to do a forward solve of my system. This will likely consist of mostly reading through the source code and understanding what is actually happening
+  * I may need to start very small with a system I know the solution to so that I can ensure that I'm utilizing the code correctly
+* I will also continue to read up on textbooks involving the forward and inverse solutions of these problems
 
 
