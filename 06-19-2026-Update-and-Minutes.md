@@ -1,4 +1,4 @@
-## Alex Weekly Update
+## Alex Update
 
 It has been a while. I will try to make sure I write down all of the things that I have done since the last weekly update (somewhere around mid-april).
 
