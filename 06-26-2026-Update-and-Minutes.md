@@ -34,7 +34,7 @@ NOTE: Currently the way the ORMATEX implementation works is that I'm solving a s
 
 ### TODO
 
-* Figure out how to form the matrix better. Possible that I want to set the RHS as a sum of matrices like in ORMATEX so that I can separate phenomena
+* Figure out how to form the matrix better. Possible that I want to set the RHS as a sum of matrices like in ORMATEX so that I can separate phenomena. Need to understand the usage of OdeSplitSys to get this to work***
 * Implement a list of options to use as the integrator and check is ORMATEX has its own CRAM Solver first, if not just use mine
 * Purposefully generate a system that CRAM should fail on so that I can check the behavior of the two (and thus understand what it is I want to make)
 * Investigate the solvers that ORMATEX comes with so that I can know if the one I want is in there
