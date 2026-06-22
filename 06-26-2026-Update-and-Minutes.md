@@ -5,6 +5,8 @@
 The other two sections are obviously also part of my PhD, but I'll talk about the proposal here. 
 I'm making good progress, I'd say that I've actually got it mostly written** and by that I mean that I have regurgitated everything I wanted to say that I already know and what's left is the stuff I plan on figuring out. So I need to meet with Dr. Clarno to check what I should include and what I shouldn't because if I can propose without knowing exactly how I want to do the forward problem then maybe I can just do that. I just say that because theoretically I'm kind of at the point where all that's left is to "simply solve it" and the theoretical framework is almost finalized. That seems like enough to propose with-- at least to me.
 
+Thoughts on inverse problem: we need to be careful because we are going to be generating test data and reconstruction with the same model
+
 ##
 
 ### MSGATR
