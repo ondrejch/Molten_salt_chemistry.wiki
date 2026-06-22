@@ -17,15 +17,25 @@ Working on making my own script with ORMATEX to practice time integration. I wan
 I'm just going to make a script that creates .xml files with the data to read into the ORMATEX sim which is maybe the best way to do it to begin with because it will reduce the time that Python takes reading through .h5 files if you call the data in OpenMC. 
 Alternatively, I could try to make it so that MSGATR can use ORMATEX's integrators but I would need to remove the OpenMC dependency to do so. Actually wait MSGATR doesn't have an OpenMC dependency. Am I the GOAT?
 
+Ran into some issues trying to get MSGATR to run an ORMATEX integration. The first thing that needed to happen was convert all arrays to jax arrays. That wasn't so bad, but JAX also makes you have a very specific class structure to use its integration which meant I had to add a new class with a LHS and RHS attribute in it. That's fine. But the problem is that in order to assign my matrix I had to do something insane which is to use Python's __set__attr__ function because Equinox doesn't let you edit the classes and interprets them as datatypes. Anyway, it ended up working.
+
+Then there were some issues with the Krylov subspace. You may need to specify a maximum Krylov subspace dimension of the same size as your matrix. Unsure. It works now. I have generated comparison plots that show that CRAM and epi3 are giving the same result for whatever it is that I'm running (I forgor)
+
+NOTE: Currently the way the ORMATEX implementation works is that I'm solving a single time step at a time so that I can update the flux. This is not how it is done in the ORMATEX examples so it may be the case that this is wrong. We'll need to evaluate this.
+
 ##
 
+### TODO
 
+* Figure out how to form the matrix better. Possible that I want to set the RHS as a sum of matrices like in ORMATEX so that I can separate phenomena
+* Implement a list of options to use as the integrator and check is ORMATEX has its own CRAM Solver first, if not just use mine
+* Purposefully generate a system that CRAM should fail on so that I can check the behavior of the two (and thus understand what it is I want to make)
+* Investigate the solvers that ORMATEX comes with so that I can know if the one I want is in there
+
+##
 
 ### Help/Questions 
 * 
-
-### Help/Questions
-*
 
 ## Meeting Minutes
 
