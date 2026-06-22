@@ -6,7 +6,7 @@
 
 ### MSGATR
 
-My own solver code that I've developed off-and-on for a while now has the working name "MSGATR" (Molten Salt GAs TRansport). I have worked a bit with Gemini to clean it up. (Yes, I have finally caved and began using AI for the first time. Betrayal of one's self is a wound that cannot heal.) It does the same thing but now it's actually somewhat readable. Now that I can understand better what I actually made, I'll try to integrate it with ORMATEX rather than my manual CRAM solver. Maybe I'll make it an option. 
+My own solver code that I've developed off-and-on for a while now has the working name "MSGATR" (Molten Salt GAs TRansport). I have worked a bit with Gemini to clean it up. (Yes, I have finally caved and began using AI for the first time. Betrayal of one's self is a wound that cannot heal.) It does the same thing but now it's actually somewhat readable. Now that I can understand better what I actually made, I'll try to integrate it with ORMATEX rather than my manual CRAM solver. Maybe I'll add the option to choose your integrator. 
 
 ##
 
