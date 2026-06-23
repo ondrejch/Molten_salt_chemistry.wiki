@@ -28,15 +28,20 @@ Then there were some issues with the Krylov subspace. You may need to specify a 
 
 Okay so if I want this to be truly nonlinear, like in the example, I'm gonna have to make sure that I'm not generating the matrices themselves inside of the ode system class and rather I'm passing them in premade. Gemini thinks that this is because JIT doesn't let you do loops and dictionary lookups. This kind of tracks because in the example he makes the matrix out of zeros and does a very specific assignment for the mass transfer terms.  
 
-I have implemented the nonlinear solver for both CRAM and ORMATEX and the results aren't looking too good I think. The solves do complete though so that rules and they clearly have different behavior depending on if they are linear or nonlinear which is nice. Seems likely fixable then.
+I
 
 NOTE: Currently the way the ORMATEX implementation works is that I'm solving a single time step at a time so that I can update the flux. This is not how it is done in the ORMATEX examples so it may be the case that this is wrong. We'll need to evaluate this.
 
 ##
 
+### Working
+
+I have implemented the nonlinear solver for ORMATEX but I'm realizing something about CRAM which is that it actually just can't use the ORMATEX mass transfer function at all bc that function (srcf_xe_av()) is designed to return rates (1/s) that are not meant to be multiplied by the matrix A to begin with so I either need to build a new function or I need to abandon it. I'd really like to show that it doesn't work on nonlinear terms though and not just that it isn't compatible with the current setup.
+
+##
+
 ### TODO
 
-* Figure out how to form the matrix better. Possible that I want to set the RHS as a sum of matrices like in ORMATEX so that I can separate phenomena. Need to understand the usage of OdeSplitSys to get this to work***
 * Implement a list of options to use as the integrator and check is ORMATEX has its own CRAM Solver first, if not just use mine
 * Purposefully generate a system that CRAM should fail on so that I can check the behavior of the two (and thus understand what it is I want to make)
 * Investigate the solvers that ORMATEX comes with so that I can know if the one I want is in there
