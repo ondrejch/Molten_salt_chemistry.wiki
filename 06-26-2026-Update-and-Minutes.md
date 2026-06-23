@@ -28,6 +28,8 @@ Then there were some issues with the Krylov subspace. You may need to specify a 
 
 Okay so if I want this to be truly nonlinear, like in the example, I'm gonna have to make sure that I'm not generating the matrices themselves inside of the ode system class and rather I'm passing them in premade. Gemini thinks that this is because JIT doesn't let you do loops and dictionary lookups. This kind of tracks because in the example he makes the matrix out of zeros and does a very specific assignment for the mass transfer terms.  
 
+I have implemented the nonlinear solver for both CRAM and ORMATEX and the results aren't looking too good I think. The solves do complete though so that rules and they clearly have different behavior depending on if they are linear or nonlinear which is nice. Seems likely fixable then.
+
 NOTE: Currently the way the ORMATEX implementation works is that I'm solving a single time step at a time so that I can update the flux. This is not how it is done in the ORMATEX examples so it may be the case that this is wrong. We'll need to evaluate this.
 
 ##
