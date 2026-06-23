@@ -36,6 +36,8 @@ NOTE: Currently the way the ORMATEX implementation works is that I'm solving a s
 
 I have implemented the nonlinear solver for ORMATEX but I'm realizing something about CRAM which is that it actually just can't use the ORMATEX mass transfer function at all bc that function (srcf_xe_av()) is designed to return rates (1/s) that are not meant to be multiplied by the matrix A to begin with so I either need to build a new function or I need to abandon it. I'd really like to show that it doesn't work on nonlinear terms though and not just that it isn't compatible with the current setup.
 
+Another thing is somehow it seems that in the nonlinear ormatex solve we are having an issue where the state vector getting passed into the nonlinear ode system is modifying the state before the solve even happens? Like what I am printing inside of the solver is different than the previous result even though that's what should be getting passed in. This maybe makes sense because u_dot is getting returned and that has stuff added to it but like yeah I think maybe the problem has to do with u_dot being what's returned after its modified and so we need to not have that override the actual state??
+
 ##
 
 ### TODO
