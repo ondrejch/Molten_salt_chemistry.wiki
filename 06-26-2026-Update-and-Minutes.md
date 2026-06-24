@@ -38,6 +38,8 @@ I have implemented the nonlinear solver for ORMATEX but I'm realizing something 
 
 Another thing is somehow it seems that in the nonlinear ormatex solve we are having an issue where the state vector getting passed into the nonlinear ode system is modifying the state before the solve even happens? Like what I am printing inside of the solver is different than the previous result even though that's what should be getting passed in. This maybe makes sense because u_dot is getting returned and that has stuff added to it but like yeah I think maybe the problem has to do with u_dot being what's returned after its modified and so we need to not have that override the actual state??
 
+I am also having negative values for concentrations iterating on themselves and causing infinite surface area and thus infinite rate transfer which is bad
+
 ##
 
 ### TODO
