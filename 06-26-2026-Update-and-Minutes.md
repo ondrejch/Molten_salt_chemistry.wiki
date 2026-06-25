@@ -7,7 +7,7 @@ I'm making good progress, I'd say that I've actually got it mostly written** and
 
 Thoughts on inverse problem: we need to be careful because we are going to be generating test data and reconstruction with the same model
 
-I made a GitHub for MSGATR finally. Currently private but this should probably make it easier to track my changes
+I made a GitHub for MSGATR finally. I am going to do the more long-form updates (like this) on there and just put the highlights in here. Currently private but this should probably make it easier to track my changes
 
 ##
 
