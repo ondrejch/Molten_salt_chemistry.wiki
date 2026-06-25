@@ -19,7 +19,7 @@ Ran into some issues trying to get MSGATR to run an ORMATEX integration. The fir
 
 Okay so if I want this to be truly nonlinear, like in the example, I'm gonna have to make sure that I'm not generating the matrices themselves inside of the ode system class and rather I'm passing them in premade. Gemini thinks that this is because JIT doesn't let you do loops and dictionary lookups. This kind of tracks because in the example he makes the matrix out of zeros and does a very specific assignment for the mass transfer terms.  
 
-I have created a system that should theoretically let you CRAM solve the system by precalculating the interfacial area concentration which I'm calling the "nonlinear" version of CRAM (ofc, it is linear). After comparing this to the true nonlinear solve in ORMATEX, the results seem to be basically identical, which is not great.
+I have created a system that should theoretically let you CRAM solve the system by precalculating the interfacial area concentration which I'm calling the "nonlinear" version of CRAM (ofc, it is linear). With help from Gemini, I have figured out how to show the nonlinear failures of the CRAM solver. If you decrease the void fraction, then the driving factor changing interfacial area is migration of xenon into the bubbles. So by changing the value of alpha_g (or gas fraction) down to 1e-8 and choosing a large time step, we see a big discrepancy in the bubble concentration after a one hour time step. This comes from the frozen matrix used in CRAM. You can really see this by running the "nonlinear" cram solve with the linear ormatex solve -> the two then agree. This is great.
 
 I have implemented the epsilon removal constant as its own matrix, it was not hard
 
