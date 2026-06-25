@@ -13,6 +13,12 @@ Thoughts on inverse problem: we need to be careful because we are going to be ge
 
 My own solver code that I've developed off-and-on for a while now has the working name "MSGATR" (Molten Salt GAs TRansport). I have worked a bit with Gemini to clean it up. (Yes, I have finally caved and began using AI for the first time. Betrayal of one's self is a wound that cannot heal.) It does the same thing but now it's actually somewhat readable. Now that I can understand better what I actually made, I'll try to integrate it with ORMATEX rather than my manual CRAM solver. Maybe I'll add the option to choose your integrator. 
 
+Ran into some issues trying to get MSGATR to run an ORMATEX integration. The first thing that needed to happen was convert all arrays to jax arrays. That wasn't so bad, but JAX also makes you have a very specific class structure to use its integration which meant I had to add a new class with a LHS and RHS attribute in it. That's fine. But the problem is that in order to assign my matrix I have to let the class know before initialization what type it's going to be. Anyway, it ended up working.
+
+Okay so if I want this to be truly nonlinear, like in the example, I'm gonna have to make sure that I'm not generating the matrices themselves inside of the ode system class and rather I'm passing them in premade. Gemini thinks that this is because JIT doesn't let you do loops and dictionary lookups. This kind of tracks because in the example he makes the matrix out of zeros and does a very specific assignment for the mass transfer terms.  
+
+I have implemented the epsilon removal constant as its own matrix, it was not hard
+
 ##
 
 ### ORMATEX
@@ -22,11 +28,9 @@ Working on making my own script with ORMATEX to practice time integration. I wan
 I'm just going to make a script that creates .xml files with the data to read into the ORMATEX sim which is maybe the best way to do it to begin with because it will reduce the time that Python takes reading through .h5 files if you call the data in OpenMC. 
 Alternatively, I could try to make it so that MSGATR can use ORMATEX's integrators but I would need to remove the OpenMC dependency to do so. Actually wait MSGATR doesn't have an OpenMC dependency. Am I the GOAT?
 
-Ran into some issues trying to get MSGATR to run an ORMATEX integration. The first thing that needed to happen was convert all arrays to jax arrays. That wasn't so bad, but JAX also makes you have a very specific class structure to use its integration which meant I had to add a new class with a LHS and RHS attribute in it. That's fine. But the problem is that in order to assign my matrix I have to let the class know before initialization what type it's going to be. Anyway, it ended up working.
+There were some issues with the Krylov subspace. You may need to specify a maximum Krylov subspace dimension of the same size as your matrix. Unsure. It works now. I have generated comparison plots that show that CRAM and epi3 are giving the same result for whatever it is that I'm running (I forgor)
 
-Then there were some issues with the Krylov subspace. You may need to specify a maximum Krylov subspace dimension of the same size as your matrix. Unsure. It works now. I have generated comparison plots that show that CRAM and epi3 are giving the same result for whatever it is that I'm running (I forgor)
 
-Okay so if I want this to be truly nonlinear, like in the example, I'm gonna have to make sure that I'm not generating the matrices themselves inside of the ode system class and rather I'm passing them in premade. Gemini thinks that this is because JIT doesn't let you do loops and dictionary lookups. This kind of tracks because in the example he makes the matrix out of zeros and does a very specific assignment for the mass transfer terms.  
 
 
 ##
