@@ -50,10 +50,8 @@ I am also having negative values for concentrations iterating on themselves and 
 
 ### TODO
 
-* Implement a list of options to use as the integrator and check is ORMATEX has its own CRAM Solver first, if not just use mine
-* Purposefully generate a system that CRAM should fail on so that I can check the behavior of the two (and thus understand what it is I want to make)
 * Investigate the solvers that ORMATEX comes with so that I can know if the one I want is in there
-* Currently the way the ORMATEX implementation works is that I'm solving a single time step at a time so that I can update the flux. This is not how it is done in the ORMATEX examples so it may be the case that this is wrong. We'll need to evaluate this. Potential fix is to have the flux get generated inside the Nonlinear class but that may not be possible
+
 
 ##
 
